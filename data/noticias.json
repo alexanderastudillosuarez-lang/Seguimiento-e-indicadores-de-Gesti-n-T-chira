@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-11-28T18:43:59.910382",
+  "ultima_actualizacion": "2026-11-29T19:03:56.644771",
   "noticias": [
+    {
+      "id": 1795979036,
+      "titulo": "Trump ordena nuevamente que planta de carbón en mal estado permanezca abierta, incluso después de que un tribunal dijera que es ilegal",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Trump ordena nuevamente que planta de carbón en mal estado permanezca abierta, incluso después de que un tribunal dijera que es ilegal",
+      "fuente": "País Minero",
+      "fecha": "2026-11-29T19:03:56.643754",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33105:trump-ordena-nuevamente-que-planta-de-carbon-en-mal-estado-permanezca-abierta-in-20261116160624&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1795979035,
+      "titulo": "Colombia le apunta a desbancar a China como el principal productor de coque del mundo - Revista Semana",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSy0wS19zZE9uYXpJRWEwcmdzNkluYm5VRklSNzJabHhGR0VXZ0hhYk1kV3FLd2I0Rzd1Szhnd1lhRDlONnNIaEYtSlNSeFpLMWJ5M1FQQTV2bl96ak90a2drR2xiZTRkalZNLWpJc19lNWZfamdTZFZMV01JSEtzajQ4YlVMaDVnUzVTZk83YWp2VzZsVlJUYlIwWDBITGhTLUk1cW5iUmVacl",
+      "fuente": "Revista Semana",
+      "fecha": "2022-09-22T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSy0wS19zZE9uYXpJRWEwcmdzNkluYm5VRklSNzJabHhGR0VXZ0hhYk1kV3FLd2I0Rzd1Szhnd1lhRDlONnNIaEYtSlNSeFpLMWJ5M1FQQTV2bl96ak90a2drR2xiZTRkalZNLWpJc19lNWZfamdTZFZMV01JSEtzajQ4YlVMaDVnUzVTZk83YWp2VzZsVlJUYlIwWDBITGhTLUk1cW5iUmVaclRsOXJKNjBiTF9uX1ZGMzFPTXRnR2R4ZjlHdjNLQXM2QXFrenJLYTVjbjJTdUxhU3BVX1hraWVR0gHnAUFVX3lxTE5iaHJsMWRUaEF5VERhSFdQXzhuYWdUam02ODFYMldXX0NLWWlHdWUwSldTUm93N1kydHA4Zmh4b1hDaFBiRHNJYVN2LTdMWEZHS0VPY2pLMldEby00WVhsd21DZHhYazJMMkgtd3pZTWhUT3dQRDJsRXdGaWVaRnBCeERFbmFLYTQ1QlFwYU10OUpBaEQzeXo1TDZBalE0dGNMenN4OXBrNGwydG1mQWxDbUJfR21za2pTVHlPLWRENk14T3dLU0JaVFh3OGJqOHltUlNJMzI4Q01MZUpxZllzMk1kZ1FKcw?oc=5",
+      "tags": [
+        "mercado",
+        "carbón coquizable metalúrgico"
+      ]
+    },
     {
       "id": 1795891439,
       "titulo": "La oportunidad de negocio verde que hay en la reducción del metano en el sector carbón - laopinion.co",
@@ -869,36 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1790958841,
-      "titulo": "Perfil y datos de la empresa Alpha Metallurgical Resources, Inc. (AMR) - Yahoo Finanzas",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSb2k2VUFUejdpNzFfbHUtbXhVdkdJZC16Z1pSWVczSlRWY3hMSDdadVFmSDNrNkpwNndudW44ZXVyMThVb2NkVFRlTDRBY1VieWJQRnN1YmhYVVVFdVlLbg?oc=5\" target=\"_blank\">Perfil y datos de la empresa Alpha Metallurgical Resources, Inc. (AMR)</a>  <",
-      "fuente": "Yahoo Finanzas",
-      "fecha": "2018-04-24T22:13:06",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSb2k2VUFUejdpNzFfbHUtbXhVdkdJZC16Z1pSWVczSlRWY3hMSDdadVFmSDNrNkpwNndudW44ZXVyMThVb2NkVFRlTDRBY1VieWJQRnN1YmhYVVVFdVlLbg?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
-      ]
-    },
-    {
-      "id": 1790875133,
-      "titulo": "Quienes habitan en el caserío La Lomita del municipio Sucre, en #Tachira, alertaron sobre el agrietamiento de un terreno de donde emana humo y fuego. El hecho obligó a autoridades locales, geólogos y a equipos de organismos de prevención a trasladars - facebook.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzJzQVJEQ2xPc0xkSWpBMzh6X29xdlN4c0lDR3o0aThQanllM1NnMXV4YS1JYVJvNk5PczhPejNkR1A0RkZQbnpKR1R5V3lfYTVwS01xRE9idjJsRGE1ZmRaMUhuQk5kYzc3ejVmWGR5dFo4WWFSX2Z2ZnM5cWtsVDFpVWx0dDg3c0Z5U0pZNWw1RVZHbFJvQzNTN3RvaU5RQTNjbWE0YjRDc3",
-      "fuente": "facebook.com",
-      "fecha": "2026-07-16T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUzJzQVJEQ2xPc0xkSWpBMzh6X29xdlN4c0lDR3o0aThQanllM1NnMXV4YS1JYVJvNk5PczhPejNkR1A0RkZQbnpKR1R5V3lfYTVwS01xRE9idjJsRGE1ZmRaMUhuQk5kYzc3ejVmWGR5dFo4WWFSX2Z2ZnM5cWtsVDFpVWx0dDg3c0Z5U0pZNWw1RVZHbFJvQzNTN3RvaU5RQTNjbWE0YjRDc3l6TTd1NFliSVJ1UG5DN3BOSGNSSFJsRlpmckxwVHJqQVNuM2ZQeUwtSnI2MEdDLXllOTBEQlZWMA?oc=5",
-      "tags": [
-        "mercado",
-        "minería carbón Táchira Venezuela"
       ]
     }
   ]
