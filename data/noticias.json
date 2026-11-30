@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-11-29T19:03:56.644771",
+  "ultima_actualizacion": "2026-11-30T23:58:01.376593",
   "noticias": [
+    {
+      "id": 1796083081,
+      "titulo": "Venezuela: así es trabajar en una mina artesanal de carbón - El Espectador",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVBwTWdaUXhmRXMwbnFKUFhPUTcyaXltX0RsMlpxT2xVNjZ1RlpFNjRSSG1TQVRLMmZGSExrYVg1TkI3RXFIZGl4ZEFrakNSTmVNWHF5Y3gxaGFBaW9Dbk9FU2xTNUd4T193c1FPMWpLVFYxaG5paDJheGdsVlpnTm1mMjdKOEkxcTBiUzlaS2dobVhqTFJQWjhoak80WFF0YVd6NFRPNl9YV2",
+      "fuente": "El Espectador",
+      "fecha": "2022-03-14T07:00:00",
+      "categoria": "geopolitica",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeVBwTWdaUXhmRXMwbnFKUFhPUTcyaXltX0RsMlpxT2xVNjZ1RlpFNjRSSG1TQVRLMmZGSExrYVg1TkI3RXFIZGl4ZEFrakNSTmVNWHF5Y3gxaGFBaW9Dbk9FU2xTNUd4T193c1FPMWpLVFYxaG5paDJheGdsVlpnTm1mMjdKOEkxcTBiUzlaS2dobVhqTFJQWjhoak80WFF0YVd6NFRPNl9YV2MxVTgwSnc2NlLSAcgBQVVfeXFMTkFfV1ItZFk4MjM2SHVHM3dla19FMV84U1hQT3lSVTl1eFd4M0puUWlCVWRCRm0yZktsQjNhdWJPWTNfbkZLTUlENDN3WlZnSVZVUktHalJNZmlsN05URnZsWWhSNW90aEZXUEhtWXBZcEYzQk0yMTNLR0dBaVdFZmxSb0gyOWFfV2dzUXBqbFRPbVhCd1dySU51MjFtVEptel9Xdk82ZWVkOEpLMzNyaWROUFZqT3ZKS1o4VF9heGU2cF8zNW5Xd1I?oc=5",
+      "tags": [
+        "mercado",
+        "minería carbón Táchira Venezuela"
+      ]
+    },
     {
       "id": 1795979036,
       "titulo": "Trump ordena nuevamente que planta de carbón en mal estado permanezca abierta, incluso después de que un tribunal dijera que es ilegal",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1790958843,
-      "titulo": "China impulsa a los mineros de carbón a aumentar la oferta mientras los precios suben",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: China impulsa a los mineros de carbón a aumentar la oferta mientras los precios suben",
-      "fuente": "País Minero",
-      "fecha": "2026-10-02T16:34:03.375714",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=31734:china-impulsa-a-los-mineros-de-carbon-a-aumentar-la-oferta-mientras-los-precios--20260918050250&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
