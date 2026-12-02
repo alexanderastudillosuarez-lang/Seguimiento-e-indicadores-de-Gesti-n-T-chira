@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-11-30T23:58:01.376593",
+  "ultima_actualizacion": "2026-12-02T08:34:53.970146",
   "noticias": [
+    {
+      "id": 1796200493,
+      "titulo": "Carbón que extraen desde Las Minas de Lobatera es llevado de contrabando a Colombia - La Opinión Cúcuta",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnkyQzFVV3NkOXFGdm1vWTRMaTVYVmtGLVN2UG9YXzYtNEFmenkxZExQS0FIbkJqN3lrOFFNb2dJVmdadzdOc2diZzBaVEtFa1BwbEZwbldsaUZYdmJvbjZHeUdpa1MyZ1dqVl90NndqQzFFbldFNDdHaHotbHQxY0VNVEFVb2RyTnZaZ1B2WnJGTDRsU2RIXzF6ZFVIWGNnN1V5bUNGWXdUVj",
+      "fuente": "La Opinión Cúcuta",
+      "fecha": "2022-05-27T07:00:00",
+      "categoria": "geopolitica",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVnkyQzFVV3NkOXFGdm1vWTRMaTVYVmtGLVN2UG9YXzYtNEFmenkxZExQS0FIbkJqN3lrOFFNb2dJVmdadzdOc2diZzBaVEtFa1BwbEZwbldsaUZYdmJvbjZHeUdpa1MyZ1dqVl90NndqQzFFbldFNDdHaHotbHQxY0VNVEFVb2RyTnZaZ1B2WnJGTDRsU2RIXzF6ZFVIWGNnN1V5bUNGWXdUVjVtcjdBeHlIcHpvY2lFeXc?oc=5",
+      "tags": [
+        "mercado",
+        "minería carbón Táchira Venezuela"
+      ]
+    },
     {
       "id": 1796083081,
       "titulo": "Venezuela: así es trabajar en una mina artesanal de carbón - El Espectador",
@@ -884,21 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1791039969,
-      "titulo": "El colapso de Ormuz desata la fiebre por el carbón térmico - La Razón",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNVdYaE5ZMTVOcmJ6VHVLMlVUNU5kM1p0X2dELUc3eTJCN0w5NzVfaXNtNUJnSmF6dHo0el9aWEpIdkNuaHdHX21CT1ZERTRkRkE1dWdQSm9veHJoTGlOTWlBTGloNTVvaVFGVERTZkJsaXotTWVtQ1N1Y19tTDVsajl2QzhnMlFJZDVEaUduNk02bDMwWEMweDFJSVhrLUdHOERWYWtBa2Z1LX",
-      "fuente": "La Razón",
-      "fecha": "2026-09-27T01:41:37",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNVdYaE5ZMTVOcmJ6VHVLMlVUNU5kM1p0X2dELUc3eTJCN0w5NzVfaXNtNUJnSmF6dHo0el9aWEpIdkNuaHdHX21CT1ZERTRkRkE1dWdQSm9veHJoTGlOTWlBTGloNTVvaVFGVERTZkJsaXotTWVtQ1N1Y19tTDVsajl2QzhnMlFJZDVEaUduNk02bDMwWEMweDFJSVhrLUdHOERWYWtBa2Z1LXZpTnB2UGJR0gHGAUFVX3lxTE5zUzVZQTRpZjBuenkzUmloSndCYTRKcThQcEhfQU4tYkVLV3lITUYwbmRiUmY5Y2hLbnBPWk44cDVVMHVPazFzM05aM0o2SWk0anI3MDNqWTh6c3ZkNGZROWZLOE8zc1QtTnhkZjJiRnpyV2Uwcl9XUUVfbFZVNmRjQ0poUkVIaVc3RVNRX0NXRjdGMHdwcEtZUkdELUZFRjRIdVhlRlp1bWlqbDV1NndoekNvV3NJZ2pqcjJSODlqbkhSdGpQUQ?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
       ]
     }
   ]
