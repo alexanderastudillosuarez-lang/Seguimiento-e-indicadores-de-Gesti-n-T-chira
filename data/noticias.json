@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-02T08:34:53.970146",
+  "ultima_actualizacion": "2026-12-03T13:11:02.162055",
   "noticias": [
+    {
+      "id": 1796303462,
+      "titulo": "La falla de una planta de carbón, no la energía solar fotovoltaica, provocó el último apagón en Sri Lanka.",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La falla de una planta de carbón, no la energía solar fotovoltaica, provocó el último apagón en Sri Lanka.",
+      "fuente": "País Minero",
+      "fecha": "2026-12-03T13:11:02.160892",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33093:la-falla-de-una-planta-de-carbon-no-la-energia-solar-fotovoltaica-provoco-el-ult-20261116060330&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1796303460,
+      "titulo": "Coque metalúrgico, entre los productos más exportados del país - Portafolio.co",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBkSlc2Sm8yVUtnLWgyRlFQSGtnQ2RwcllEM3pLcDBxRmVpd0hfMXJSVnZPZkNIakN6YklmSGxZajVlcmtmMmFyX19uTTNibWFrVWtNU05zZUpZVGZ6aFFFMXRsRFltam9saWFWeGRqeXRCS0VmdW9MbFFzUDE3SmJtd01QeFdBYWUxcVdSeHhfVUdaRUgydlBnUUtkU3hXejEybXZaN1FjX2",
+      "fuente": "Portafolio.co",
+      "fecha": "2021-10-06T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSnBkSlc2Sm8yVUtnLWgyRlFQSGtnQ2RwcllEM3pLcDBxRmVpd0hfMXJSVnZPZkNIakN6YklmSGxZajVlcmtmMmFyX19uTTNibWFrVWtNU05zZUpZVGZ6aFFFMXRsRFltam9saWFWeGRqeXRCS0VmdW9MbFFzUDE3SmJtd01QeFdBYWUxcVdSeHhfVUdaRUgydlBnUUtkU3hXejEybXZaN1FjX2QtYmZueVRn0gG3AUFVX3lxTFBJRXJWNllrMXpZZVhUOTNpTTdkR1k3bXJLLWJWaFdPRVpISVBTUUFJYVdSN094STJVN1pEN0VFMmJhU3lnYXJsSFFyNlNNODI1LXNfMy16OWZKcUFsRVliQnYtUHAwTl93bWRnek1GZmhnZmNYZE45SHFPNVAyTjB0c1cyR0ZnOUhPaUxHUGlGMXJOd2JQa3hTbG82S2lpcXFBNGlpVzBXeU5IOWdjUDU3alhRVUJRVQ?oc=5",
+      "tags": [
+        "mercado",
+        "carbón coquizable metalúrgico"
+      ]
+    },
     {
       "id": 1796200493,
       "titulo": "Carbón que extraen desde Las Minas de Lobatera es llevado de contrabando a Colombia - La Opinión Cúcuta",
@@ -866,36 +896,6 @@
       "mineral": "carbon_energetico",
       "sentimiento": "neutral",
       "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=31860:glencore-detiene-el-ferrocarril-de-carbon-de-cerrejon-tras-ataque-20260923150622&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1791128573,
-      "titulo": "Precio de acciones, noticias, cotización e historial de Warrior Met Coal, Inc. (HCC) - es.finance.yahoo.com",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUYnpLUFltTXo4S01POTBZVzJMNjhkdXpNX0ZHNldJd3dibW44bm5lckEwU3puT1dtR1FXc0VISEtsU0JGRGwxQmN6bE1kX1ZT?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Warrior Met Coal, Inc. (HCC)</a>  <font col",
-      "fuente": "es.finance.yahoo.com",
-      "fecha": "2017-05-31T07:18:27",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBUYnpLUFltTXo4S01POTBZVzJMNjhkdXpNX0ZHNldJd3dibW44bm5lckEwU3puT1dtR1FXc0VISEtsU0JGRGwxQmN6bE1kX1ZT?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
-      ]
-    },
-    {
-      "id": 1791039970,
-      "titulo": "India Aumenta Entregas de Carbón por Ferrocarril a Medida que las Reservas de las Plantas de Energía Disminuyen",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: India Aumenta Entregas de Carbón por Ferrocarril a Medida que las Reservas de las Plantas de Energía Disminuyen",
-      "fuente": "País Minero",
-      "fecha": "2026-10-03T15:06:10.745148",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=31495:india-aumenta-entregas-de-carbon-por-ferrocarril-a-medida-que-las-reservas-de-la-20260907150249&catid=116&Itemid=10001",
       "tags": [
         "carbón",
         "país minero"

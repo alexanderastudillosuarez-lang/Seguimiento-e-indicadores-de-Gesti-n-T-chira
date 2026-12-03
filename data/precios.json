@@ -1,11 +1,11 @@
 {
-  "ultima_actualizacion": "2026-12-02T08:34:53.493993",
+  "ultima_actualizacion": "2026-12-03T13:11:00.270424",
   "carbon_energetico": {
     "nombre": "Carbón Energético (Newcastle)",
     "unidad": "USD/Ton",
-    "precio_actual": 147.72,
-    "variacion_diaria": 0.76,
-    "variacion_diaria_pct": 0.52,
+    "precio_actual": 148.34,
+    "variacion_diaria": 0.62,
+    "variacion_diaria_pct": 0.42,
     "variacion_semanal_pct": -2.1,
     "variacion_mensual_pct": 3.8,
     "variacion_anual_pct": -12.4,
@@ -13,16 +13,15 @@
     "min_historico": 47.23,
     "historico": {
       "7d": [
-        144.56,
         144.65,
         145.46,
         145.86,
         146.51,
         146.96,
-        147.72
+        147.72,
+        148.34
       ],
       "30d": [
-        147.7,
         147.33,
         146.61,
         145.57,
@@ -51,10 +50,10 @@
         145.86,
         146.51,
         146.96,
-        147.72
+        147.72,
+        148.34
       ],
       "90d": [
-        140.34,
         141.73,
         142.72,
         143.76,
@@ -143,10 +142,10 @@
         145.86,
         146.51,
         146.96,
-        147.72
+        147.72,
+        148.34
       ],
       "365d": [
-        315.5,
         317.8,
         316.3,
         318.7,
@@ -510,22 +509,23 @@
         145.86,
         146.51,
         146.96,
-        147.72
+        147.72,
+        148.34
       ]
     },
     "precio_consenso": {
-      "precio_consenso": 147.72,
+      "precio_consenso": 148.34,
       "precio_min": 138.6,
-      "precio_max": 155.3,
+      "precio_max": 156.85,
       "n_fuentes": 10
     }
   },
   "carbon_coquizable": {
     "nombre": "Carbón Coquizable (Premium HCC)",
     "unidad": "USD/Ton",
-    "precio_actual": 250.8,
-    "variacion_diaria": 0.3,
-    "variacion_diaria_pct": 0.12,
+    "precio_actual": 250.53,
+    "variacion_diaria": -0.27,
+    "variacion_diaria_pct": -0.11,
     "variacion_semanal_pct": 1.8,
     "variacion_mensual_pct": -2.3,
     "variacion_anual_pct": -8.7,
@@ -533,16 +533,15 @@
     "min_historico": 88.5,
     "historico": {
       "7d": [
-        250.21,
         250.66,
         251.06,
         251.11,
         250.89,
         250.5,
-        250.8
+        250.8,
+        250.53
       ],
       "30d": [
-        265.54,
         264.4,
         263.01,
         261.61,
@@ -571,10 +570,10 @@
         251.11,
         250.89,
         250.5,
-        250.8
+        250.8,
+        250.53
       ],
       "90d": [
-        268.58,
         269.03,
         270.79,
         271.86,
@@ -663,7 +662,8 @@
         251.11,
         250.89,
         250.5,
-        250.8
+        250.8,
+        250.53
       ],
       "365d": [
         225.37,
@@ -835,13 +835,14 @@
         251.11,
         250.89,
         250.5,
-        250.8
+        250.8,
+        250.53
       ]
     },
     "precio_consenso": {
-      "precio_consenso": 250.8,
-      "precio_min": 250.0,
-      "precio_max": 251.79,
+      "precio_consenso": 250.53,
+      "precio_min": 249.95,
+      "precio_max": 251.2,
       "n_fuentes": 4
     }
   },
@@ -849,8 +850,8 @@
     "nombre": "Roca Fosfática (68% BPL)",
     "unidad": "USD/Ton",
     "precio_actual": 153.02,
-    "variacion_diaria": -0.01,
-    "variacion_diaria_pct": -0.01,
+    "variacion_diaria": 0.0,
+    "variacion_diaria_pct": 0.0,
     "variacion_semanal_pct": 2.9,
     "variacion_mensual_pct": 5.4,
     "variacion_anual_pct": -3.2,
@@ -858,16 +859,15 @@
     "min_historico": 38.0,
     "historico": {
       "7d": [
-        152.87,
         152.88,
         152.98,
         152.82,
         153.01,
         153.03,
+        153.02,
         153.02
       ],
       "30d": [
-        152.58,
         152.38,
         152.5,
         152.6,
@@ -896,10 +896,10 @@
         152.82,
         153.01,
         153.03,
+        153.02,
         153.02
       ],
       "90d": [
-        152.58,
         152.76,
         152.54,
         152.51,
@@ -988,6 +988,7 @@
         152.82,
         153.01,
         153.03,
+        153.02,
         153.02
       ],
       "365d": [
@@ -1160,13 +1161,14 @@
         152.82,
         153.01,
         153.03,
+        153.02,
         153.02
       ]
     },
     "precio_consenso": {
       "precio_consenso": 153.02,
-      "precio_min": 152.49,
-      "precio_max": 153.41,
+      "precio_min": 152.17,
+      "precio_max": 153.6,
       "n_fuentes": 5
     }
   },
@@ -1315,23 +1317,23 @@
     "trading_economics_coal": {
       "nombre": "Trading Economics — Coal",
       "url": "https://es.tradingeconomics.com/commodity/coal",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 155.3,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 156.85,
       "estado": "ok",
       "metodo": "scraping_real"
     },
     "world_bank_commodity": {
       "nombre": "World Bank Commodity Markets",
       "url": "https://www.worldbank.org/en/research/commodity-markets",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 146.82,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 148.1,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "indexmundi_coal": {
       "nombre": "IndexMundi — Coal Prices",
       "url": "https://www.indexmundi.com/commodities/?commodity=coal&months=60",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
+      "ultima_sync": "2026-12-03T13:11:00.270424",
       "precio": 138.6,
       "estado": "ok",
       "metodo": "scraping_real"
@@ -1339,63 +1341,63 @@
     "iea_coal": {
       "nombre": "IEA — International Energy Agency",
       "url": "https://www.iea.org/data-and-statistics/charts/coal-prices",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 146.26,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 147.8,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "argus_media_coal": {
       "nombre": "Argus Media — Coal",
       "url": "https://www.argusmedia.com/en/coal-coke-and-biomass",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 147.94,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 148.5,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "trading_economics_coking": {
       "nombre": "Trading Economics — Coking Coal",
       "url": "https://es.tradingeconomics.com/commodity/coking-coal",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 250.0,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 251.0,
       "estado": "ok",
       "metodo": "scraping_real"
     },
     "sgx_coking": {
       "nombre": "SGX Commodity Exchange",
       "url": "https://www.sgx.com/derivatives/products/coking-coal",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 250.67,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 251.2,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "fastmarkets_coking": {
       "nombre": "Fastmarkets — Coking Coal",
       "url": "https://www.fastmarkets.com/commodities/metals/minor-metals",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 251.79,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 249.96,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "worldsteel_coking": {
       "nombre": "World Steel Association",
       "url": "https://www.worldsteel.org/steel-by-topic/raw-materials/coal.html",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 250.76,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 249.95,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "world_bank_fertilizer": {
       "nombre": "World Bank — Fertilizer Prices",
       "url": "https://www.worldbank.org/en/research/commodity-markets",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 152.49,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 153.6,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "indexmundi_phosphate": {
       "nombre": "IndexMundi — Phosphate Rock",
       "url": "https://www.indexmundi.com/commodities/?commodity=phosphate-rock",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
+      "ultima_sync": "2026-12-03T13:11:00.270424",
       "precio": 152.5,
       "estado": "ok",
       "metodo": "scraping_real"
@@ -1403,39 +1405,39 @@
     "ifa_phosphate": {
       "nombre": "IFA — Int'l Fertilizer Association",
       "url": "https://www.fertilizer.org/statistics/",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 153.37,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 153.4,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "usgs_minerals": {
       "nombre": "USGS Minerals Data",
       "url": "https://www.usgs.gov/centers/national-minerals-information-center/phosphate-rock-statistics-and-information",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 153.31,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 153.42,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "la_republica": {
       "nombre": "La República Colombia",
       "url": "https://www.larepublica.co/indicadores-economicos/commodities/carbon",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 153.55,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 154.35,
       "estado": "ok",
       "metodo": "scraping_real"
     },
     "upme": {
       "nombre": "UPME — Colombia",
       "url": "https://www.upme.gov.co/",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 147.14,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 147.27,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "acm_mineria": {
       "nombre": "ACM Minería Colombia",
       "url": "https://acmineria.com.co/",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
+      "ultima_sync": "2026-12-03T13:11:00.270424",
       "precio": 147.12,
       "estado": "ok",
       "metodo": "simulacion_delta"
@@ -1443,24 +1445,24 @@
     "pais_minero": {
       "nombre": "País Minero",
       "url": "https://www.paisminero.com/",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 147.53,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 147.13,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "sunsirs": {
       "nombre": "SunSirs — Fertilizantes",
       "url": "https://www.sunsirs.com/es",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 153.41,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 152.17,
       "estado": "ok",
       "metodo": "simulacion_delta"
     },
     "minem_venezuela": {
       "nombre": "MinDesarrollo Minero Venezuela",
       "url": "https://desarrollominero.gob.ve/",
-      "ultima_sync": "2026-12-02T08:34:53.493993",
-      "precio": 146.92,
+      "ultima_sync": "2026-12-03T13:11:00.270424",
+      "precio": 147.72,
       "estado": "ok",
       "metodo": "simulacion_delta"
     }
