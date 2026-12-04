@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-03T13:11:02.162055",
+  "ultima_actualizacion": "2026-12-04T19:39:18.557918",
   "noticias": [
+    {
+      "id": 1796413158,
+      "titulo": "Bogotá será escenario de conversación sobre el futuro del carbón y el coque",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Bogotá será escenario de conversación sobre el futuro del carbón y el coque",
+      "fuente": "País Minero",
+      "fecha": "2026-12-04T19:39:18.556850",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32610:bogota-sera-escenario-de-conversacion-sobre-el-futuro-del-carbon-y-el-coque&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1796413156,
+      "titulo": "Roca fosfórica, el nuevo ‘tesoro’ de la minería peruana después del cobre y el oro: ¿Para qué sirve? - Infobae",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVRqdFJNa25YQVYwdTktNW5FbnRCM0QyTHBlZTVyQkJiVzZFb2h6aE8ybkxuUjRrN3Bza3l1SWJrWERXNFJpWjdNc0VEUWVWOThRdmZWVXEzMFhMMWtaM1I3QmZTQkVjcDVQdXFqc2lnN000eFZmMjlGXzRiWHR6T3p4MmRkN1BOWWhmWFhRNWFGRzc1eWQ0b2V2NXB6dW5wcHk3Um1hWWVxLW",
+      "fuente": "Infobae",
+      "fecha": "2025-06-30T07:00:00",
+      "categoria": "fosfatos",
+      "mineral": "roca_fosfatica",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcVRqdFJNa25YQVYwdTktNW5FbnRCM0QyTHBlZTVyQkJiVzZFb2h6aE8ybkxuUjRrN3Bza3l1SWJrWERXNFJpWjdNc0VEUWVWOThRdmZWVXEzMFhMMWtaM1I3QmZTQkVjcDVQdXFqc2lnN000eFZmMjlGXzRiWHR6T3p4MmRkN1BOWWhmWFhRNWFGRzc1eWQ0b2V2NXB6dW5wcHk3Um1hWWVxLW9DeVEteW5ZdGNJTERuWU1Tb1FRX1B6b2sxbENyOWppcm1CbDgt0gHrAUFVX3lxTFBaUlRUVWJGeHduSUcxa3BOUGkzTWRVUzNfWmVibmtBei1NV2NoMnFDbkM3YXB0YXFRWGYtZHNiZjNheWZCZVBnU0J1QUFkVXUydklsRlQ3RC1vNUNFeTVSZFg0LU1IbHMwbWlHOFVjLTFUZldDM2JhcU5oX21CTG9jZFQtUlc0T0JHTUZaeHd4OEJzVS1CQ0M3WDNkVHNGSlQ3NDNlODZzNEstZXl0QXZQVG03TFdQYnAyYk1STkJRYm5adHdQVzdtS25kb2ZZbUhQTVNaQV9nSlVERlVJVjBtblJLUklOTkVXN1k?oc=5",
+      "tags": [
+        "mercado",
+        "roca fosfática precio"
+      ]
+    },
     {
       "id": 1796303462,
       "titulo": "La falla de una planta de carbón, no la energía solar fotovoltaica, provocó el último apagón en Sri Lanka.",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "roca fosfática precio"
-      ]
-    },
-    {
-      "id": 1791306340,
-      "titulo": "El FBI engañó a Bendito Menor y logró ubicarlo: conozca los detalles del operativo - La Opinión Cúcuta",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUtmNzktTkdORy1OcEh5bUY4aVlaTl9qMVRpWmZ1eUJYWWJYbmtwSGM3aVBMRjZsNE1GaEhNWTdtVDZhdmdkTHhmaVFXZEphM2h3ZW5HaUVKYi1SeWVubjdpZE54eTF0TkxNR1pzby1zWXVnMmFZMzI1REpXN0V3QmRTdTV6eFIzSmdEMUZ4RFJlOGRIUTVNdHkzWW4yOHlJU05WTlRNZGZjby",
-      "fuente": "La Opinión Cúcuta",
-      "fecha": "2026-09-04T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLUtmNzktTkdORy1OcEh5bUY4aVlaTl9qMVRpWmZ1eUJYWWJYbmtwSGM3aVBMRjZsNE1GaEhNWTdtVDZhdmdkTHhmaVFXZEphM2h3ZW5HaUVKYi1SeWVubjdpZE54eTF0TkxNR1pzby1zWXVnMmFZMzI1REpXN0V3QmRTdTV6eFIzSmdEMUZ4RFJlOGRIUTVNdHkzWW4yOHlJU05WTlRNZGZjby1kbFE?oc=5",
-      "tags": [
-        "mercado",
-        "site:laopinion.co minería carbón Táchira"
-      ]
-    },
-    {
-      "id": 1791128575,
-      "titulo": "Glencore detiene el ferrocarril de carbón de Cerrejón tras ataque",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Glencore detiene el ferrocarril de carbón de Cerrejón tras ataque",
-      "fuente": "País Minero",
-      "fecha": "2026-10-04T15:42:55.109150",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=31860:glencore-detiene-el-ferrocarril-de-carbon-de-cerrejon-tras-ataque-20260923150622&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
