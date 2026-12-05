@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-04T19:39:18.557918",
+  "ultima_actualizacion": "2026-12-05T19:09:24.726553",
   "noticias": [
+    {
+      "id": 1796497764,
+      "titulo": "Precio de acciones, noticias, cotización e historial de Natural Resource Partners L.P. (NRP) - Yahoo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UUmRVa21YTER4d18xYXBmb3hQRnJQNGhyR0JwWWZlbzBXVEM5M3REZ0gwamNCeTR5dDdVeWdJUm9Jd2o4U25pcE0yS1RQUTh1?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Natural Resource Partners L.P. (NRP)</a>  <",
+      "fuente": "Yahoo",
+      "fecha": "2017-04-29T01:36:48",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UUmRVa21YTER4d18xYXBmb3hQRnJQNGhyR0JwWWZlbzBXVEM5M3REZ0gwamNCeTR5dDdVeWdJUm9Jd2o4U25pcE0yS1RQUTh1?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1796413158,
       "titulo": "Bogotá será escenario de conversación sobre el futuro del carbón y el coque",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1791394988,
-      "titulo": "Grupo Hochschild acuerda vender proyecto de roca fosfórica de Bayóvar a australiana Bifox por US$61,9 millones - Gato Encerrado",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemM2VXhqcHlDR1VVWGJ3cWJvcVM2RDVwN1lYSk5yNVBBdU81cmpxQmZzUHozOTE1Rk5sbVR2blNWcTk3d1ZqcktMdUZqeEhYaXNBT096MkZybHhWSUJpczBTWWlGWTRIZVFkaDA1OWhKNFpmUU9FYU1Wc0FuVmNaZW84U21SQ29md2p6elBranBfLTlxaXhMNlBQeW94NHBodFpIY1VPMEN3Z0",
-      "fuente": "Gato Encerrado",
-      "fecha": "2026-06-16T18:51:59",
-      "categoria": "fosfatos",
-      "mineral": "roca_fosfatica",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNemM2VXhqcHlDR1VVWGJ3cWJvcVM2RDVwN1lYSk5yNVBBdU81cmpxQmZzUHozOTE1Rk5sbVR2blNWcTk3d1ZqcktMdUZqeEhYaXNBT096MkZybHhWSUJpczBTWWlGWTRIZVFkaDA1OWhKNFpmUU9FYU1Wc0FuVmNaZW84U21SQ29md2p6elBranBfLTlxaXhMNlBQeW94NHBodFpIY1VPMEN3Z0p4enluejNzcS1aNWlPdGlXRkdUV3JfcThBOWFGQ1NLTk1sUEE2VkRlMWZXNzBwT1hkNU0xRG1tNnZWNXFkWHc?oc=5",
-      "tags": [
-        "mercado",
-        "roca fosfática precio"
       ]
     }
   ]
