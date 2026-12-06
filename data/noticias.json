@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-05T19:09:24.726553",
+  "ultima_actualizacion": "2026-12-06T19:07:12.714643",
   "noticias": [
+    {
+      "id": 1796584032,
+      "titulo": "India se apresura a triplicar las reservas de carbón para prevenir apagones en verano",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: India se apresura a triplicar las reservas de carbón para prevenir apagones en verano",
+      "fuente": "País Minero",
+      "fecha": "2026-12-06T19:07:12.713561",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32777:india-se-apresura-a-triplicar-las-reservas-de-carbon-para-prevenir-apagones-en-v-20261104060309&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1796584031,
+      "titulo": "Top 15 Empresas en el mercado mundial de carbón de Coking - Spherical Insights",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXRsVl85d3pUbExpZ09qUlpIeVZsSkxCaEhMVmF0Q0psZENvRnY5QlI4NFk4Zy02UkJLX1hHS1k4cG1YQmpfNFhWV0xhVktyZWxXd2c0RHZITDczTU5MeVlzLXpTNkliOTVtWFdhVzdLNkFGQkVTR1hSenNFOFk1dEMzcTJ3MWlmcHA5ZGxQUlZGUW5ESWJsSTdYWjJVNVluNnZjTGliVVpQWV",
+      "fuente": "Spherical Insights",
+      "fecha": "2026-07-25T20:29:51",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVXRsVl85d3pUbExpZ09qUlpIeVZsSkxCaEhMVmF0Q0psZENvRnY5QlI4NFk4Zy02UkJLX1hHS1k4cG1YQmpfNFhWV0xhVktyZWxXd2c0RHZITDczTU5MeVlzLXpTNkliOTVtWFdhVzdLNkFGQkVTR1hSenNFOFk1dEMzcTJ3MWlmcHA5ZGxQUlZGUW5ESWJsSTdYWjJVNVluNnZjTGliVVpQWVBjS1I5UGpmZWN3b19BbnNEVmdJR25Ra3A0R0RLTzh5MlI?oc=5",
+      "tags": [
+        "mercado",
+        "coking coal price"
+      ]
+    },
     {
       "id": 1796497764,
       "titulo": "Precio de acciones, noticias, cotización e historial de Natural Resource Partners L.P. (NRP) - Yahoo",
@@ -869,36 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1791566592,
-      "titulo": "La demanda de carbón en Asia aumentará en 100 millones de toneladas a raíz del conflicto en Oriente Medio - El Periódico de la Energía",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWEtIcXp0amk3Z25EVFJlcElTYlhKSjh4d3dtRjhCWjMxT1Iyc0s1OWJaS0NPQ3FBZ2xwYmtWek5GMGV2U0RiSzF2Z2tEYXNXbS1yUlFCaHA2RXEyMEhtdmdUdC1mb0VwTkVWUEFDeVhJZFV6d3JENEFsSXJZZ251ZEpXbUZqWHV2UlhPLTdqSnFXQmk1a2NvT0JVMmhIMVNPUWFUUloyM2pKWE",
-      "fuente": "El Periódico de la Energía",
-      "fecha": "2026-06-09T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWEtIcXp0amk3Z25EVFJlcElTYlhKSjh4d3dtRjhCWjMxT1Iyc0s1OWJaS0NPQ3FBZ2xwYmtWek5GMGV2U0RiSzF2Z2tEYXNXbS1yUlFCaHA2RXEyMEhtdmdUdC1mb0VwTkVWUEFDeVhJZFV6d3JENEFsSXJZZ251ZEpXbUZqWHV2UlhPLTdqSnFXQmk1a2NvT0JVMmhIMVNPUWFUUloyM2pKWEFjdHdMSGMwd2pDazNsOEVja3V4OUxfLWFRdHhMSV91R2J3WU1GSWJrZ0dEMUE?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1791481656,
-      "titulo": "Tamaño del mercado del carbón metalúrgico, participación | Informe de la industria [2034] - Fortune Business Insights",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWJUMWY3R2lndlZCWVBwY1N2a0pHdnRyXzJDZ1ZOeWF0Qk9DSExxR1Ata3pFY0VmUGN4aE5pNWNFRWFqYWw5bEpPVmFpZDJZeTI1aTY2LU8yanhxLXg1YW1VclZMdWc5RTNQZDdBWDZlaC1jZUtEdnVNY2NfVUpsSG1Fdy0tMm0xTFVQdUNOYlh6WUQ0TjIw?oc=5\" target=\"_blank\">Tam",
-      "fuente": "Fortune Business Insights",
-      "fecha": "2026-09-07T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWJUMWY3R2lndlZCWVBwY1N2a0pHdnRyXzJDZ1ZOeWF0Qk9DSExxR1Ata3pFY0VmUGN4aE5pNWNFRWFqYWw5bEpPVmFpZDJZeTI1aTY2LU8yanhxLXg1YW1VclZMdWc5RTNQZDdBWDZlaC1jZUtEdnVNY2NfVUpsSG1Fdy0tMm0xTFVQdUNOYlh6WUQ0TjIw?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
       ]
     }
   ]
