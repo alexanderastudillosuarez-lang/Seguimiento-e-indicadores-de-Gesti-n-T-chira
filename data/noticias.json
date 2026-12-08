@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-06T19:07:12.714643",
+  "ultima_actualizacion": "2026-12-08T22:16:10.962811",
   "noticias": [
+    {
+      "id": 1796768170,
+      "titulo": "Asia se vuelve hacia el carbón mientras Europa se ve obligada a comprar GNL costoso",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Asia se vuelve hacia el carbón mientras Europa se ve obligada a comprar GNL costoso",
+      "fuente": "País Minero",
+      "fecha": "2026-12-08T22:16:10.961627",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33560:asia-se-vuelve-hacia-el-carbon-mientras-europa-se-ve-obligada-a-comprar-gnl-cost-20261207060152&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1796768169,
+      "titulo": "Esta es la millonada que la Ley de Rescate Fiscal podría generarle a las redes criminales - La Opinión Cúcuta",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEY4QklZcGNVQVhPdnZiOUZ5V19tN1VlYTk2WDZsUk5GYWVRcmhvbDF5RTFpcC1OcWJNX0xibDJXaDZzQ20xSmZXcW1pZHROREEybWlPV1lZWDBXcnVYcE5aNFFDeFN0dVR5V29ucG41VHdDTkd5OTN3N2F5dVZkNVpVcmtpRjdHZEp2b0xMUTdoOFRnaEtFWDMxSkd6S292VVpFMEVSSXNod3",
+      "fuente": "La Opinión Cúcuta",
+      "fecha": "2026-11-09T08:00:00",
+      "categoria": "geopolitica",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEY4QklZcGNVQVhPdnZiOUZ5V19tN1VlYTk2WDZsUk5GYWVRcmhvbDF5RTFpcC1OcWJNX0xibDJXaDZzQ20xSmZXcW1pZHROREEybWlPV1lZWDBXcnVYcE5aNFFDeFN0dVR5V29ucG41VHdDTkd5OTN3N2F5dVZkNVpVcmtpRjdHZEp2b0xMUTdoOFRnaEtFWDMxSkd6S292VVpFMEVSSXNod3ZfaVJOb2xHZWJwbVNE?oc=5",
+      "tags": [
+        "mercado",
+        "site:laopinion.co minería carbón Táchira"
+      ]
+    },
     {
       "id": 1796584032,
       "titulo": "India se apresura a triplicar las reservas de carbón para prevenir apagones en verano",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "thermal coal price"
-      ]
-    },
-    {
-      "id": 1791648542,
-      "titulo": "Venezuela inaugura complejo para la explotación de carbón a escasos metros de Cúcuta - La Opinión Cúcuta",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNanZzZW5oRHNEY0xhajFTY3pFVUNYa2RJWTdXQjc2Q05HYlBKbUxiUVlyVFBzLXpoOVNzWm9IZzZla2FWZW0tSS04cjZ3Sy1WNk1McnBSSXJNTHpFTlZuUGRHQ1hsNElUa2ZCMC1XWDVqb3d0eWRmYmh3bERjVkRCUFJ6TTBWZzh6RDY2VEFoUURZRk9zWnJ0LXRLa1d5b0lDaW1SREhlOGd4MD",
-      "fuente": "La Opinión Cúcuta",
-      "fecha": "2024-10-04T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNanZzZW5oRHNEY0xhajFTY3pFVUNYa2RJWTdXQjc2Q05HYlBKbUxiUVlyVFBzLXpoOVNzWm9IZzZla2FWZW0tSS04cjZ3Sy1WNk1McnBSSXJNTHpFTlZuUGRHQ1hsNElUa2ZCMC1XWDVqb3d0eWRmYmh3bERjVkRCUFJ6TTBWZzh6RDY2VEFoUURZRk9zWnJ0LXRLa1d5b0lDaW1SREhlOGd4MDM1ZTJaanNn?oc=5",
-      "tags": [
-        "mercado",
-        "minería carbón Táchira Venezuela"
-      ]
-    },
-    {
-      "id": 1791566593,
-      "titulo": "Entrevista | “Esperamos recuperar y trabajar para exportar nuevamente carbón a Israel”, presidente de Drummond",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Entrevista | “Esperamos recuperar y trabajar para exportar nuevamente carbón a Israel”, presidente de Drummond",
-      "fuente": "País Minero",
-      "fecha": "2026-10-09T17:23:13.547620",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=31502:entrevista-esperamos-recuperar-y-trabajar-para-exportar-nuevamente-carbon-a-isra-20260907150321&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
