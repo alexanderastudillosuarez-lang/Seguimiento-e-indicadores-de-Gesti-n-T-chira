@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-08T22:16:10.962811",
+  "ultima_actualizacion": "2026-12-11T04:15:37.473074",
   "noticias": [
+    {
+      "id": 1796962537,
+      "titulo": "Australia aprueba la expansión masiva de una mina de carbón a pesar de los objetivos climáticos.",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Australia aprueba la expansión masiva de una mina de carbón a pesar de los objetivos climáticos.",
+      "fuente": "País Minero",
+      "fecha": "2026-12-11T04:15:37.472024",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33475:australia-aprueba-la-expansion-masiva-de-una-mina-de-carbon-a-pesar-de-los-objet-20261203060336&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1796962536,
+      "titulo": "Autoridades avanzan en extinción de fuego subterráneo en Táchira tras descartar riesgos para la población - Crónica Uno",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNODEtcXp6R0hVSl9TU3dkMXZSZU5VdHNRb1pIbzgzaHJ0ZVAta1ZCYW1fWTdwN3hsdTlvTEd1RWZxYWdlMzFTWWpTRm1pMjBUT0ktazVHbTc3cFZIQnNpWmY2ZzRwbWdjWTl5a1MzYThJdjR4WWpyNmxWRHpkQlhibXlHY2RlcF9EMmx5ajhJQnFfME1COVRrWm1GeGpBdnJjM29RS3Uycw?oc=",
+      "fuente": "Crónica Uno",
+      "fecha": "2026-07-21T07:00:00",
+      "categoria": "geopolitica",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNODEtcXp6R0hVSl9TU3dkMXZSZU5VdHNRb1pIbzgzaHJ0ZVAta1ZCYW1fWTdwN3hsdTlvTEd1RWZxYWdlMzFTWWpTRm1pMjBUT0ktazVHbTc3cFZIQnNpWmY2ZzRwbWdjWTl5a1MzYThJdjR4WWpyNmxWRHpkQlhibXlHY2RlcF9EMmx5ajhJQnFfME1COVRrWm1GeGpBdnJjM29RS3Uycw?oc=5",
+      "tags": [
+        "mercado",
+        "minería carbón Táchira Venezuela"
+      ]
+    },
     {
       "id": 1796768170,
       "titulo": "Asia se vuelve hacia el carbón mientras Europa se ve obligada a comprar GNL costoso",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "coking coal price"
-      ]
-    },
-    {
-      "id": 1791835876,
-      "titulo": "Bharat Coking Coal Limited anuncia cambios en su equipo directivo con efectos a partir del 23 de septiembre de 2026 - MarketScreener España",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd2hxZEZMR2l2Z1VheFhaSENuOS1XRVpPRV9ZMGtBV0FtTy1LZExJSjYzYzE5VjMwc2pWSUw5ajl0VWxWbi03YUg0cFZnQmJQNjhjZFdQV1pQN3Q4TUU0SVNtNjczc1dtU0dnbVNyaGpSLXRBUnh1RDZHX2dLdU8xV1Q0ZEhDREhPUm1KNFEyY2lXYXExOGNlQkp5TWdEZm0zWk5NVnlwYWt2U1",
-      "fuente": "MarketScreener España",
-      "fecha": "2026-09-24T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNd2hxZEZMR2l2Z1VheFhaSENuOS1XRVpPRV9ZMGtBV0FtTy1LZExJSjYzYzE5VjMwc2pWSUw5ajl0VWxWbi03YUg0cFZnQmJQNjhjZFdQV1pQN3Q4TUU0SVNtNjczc1dtU0dnbVNyaGpSLXRBUnh1RDZHX2dLdU8xV1Q0ZEhDREhPUm1KNFEyY2lXYXExOGNlQkp5TWdEZm0zWk5NVnlwYWt2U1FrVWVmR2ZTSjNiNFhLOFVKLWRwSWdIQWdadFl3RU5OaFBQZlpDYlM4MXlabVpvVHpsZlc5enNfZDB2cTlwYXVpZg?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
-      ]
-    },
-    {
-      "id": 1791736545,
-      "titulo": "Precio de acciones, noticias, cotización e historial de Peabody Energy Corporation (BTU) - Yahoo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeHBZZzdrMjJQUFFfODY2RGRjU1dqZFVYRE9PVkJ5SVdoa2l0ejIxcFE4SWN0UFFzdmZCTXB3a2ZBS01mTENaMHh3aHg0Rm1N?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Peabody Energy Corporation (BTU)</a>  <font",
-      "fuente": "Yahoo",
-      "fecha": "2017-05-08T18:46:55",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeHBZZzdrMjJQUFFfODY2RGRjU1dqZFVYRE9PVkJ5SVdoa2l0ejIxcFE4SWN0UFFzdmZCTXB3a2ZBS01mTENaMHh3aHg0Rm1N?oc=5",
-      "tags": [
-        "mercado",
-        "thermal coal price"
       ]
     }
   ]
