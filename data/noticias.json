@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-11T04:15:37.473074",
+  "ultima_actualizacion": "2026-12-12T04:00:20.141940",
   "noticias": [
+    {
+      "id": 1797048020,
+      "titulo": "Heritage walk takes participants to landmarks linked to Mahatma - The Times of India",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1I3MTlrVGd5M2pYdkxhMzdpbDJwNkJmdVJyTTlHOXJrV1F1WTh4WEhqQnpNYWt1VFdMSm5WUXVNVDlaN0RwTkU3U2F2OTN0Ny1RVnJTeEZyZVZiSlRHMHlfQlZQQVJKSmNPTXVtOUM4R3k3RXRINnlqdXk0alY4VVJuSEREUVZmc19oajZBYW1sQ2MtZUJHRTFacUNJeDBEQTVYMHNsNHVlTX",
+      "fuente": "The Times of India",
+      "fecha": "2026-11-01T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1I3MTlrVGd5M2pYdkxhMzdpbDJwNkJmdVJyTTlHOXJrV1F1WTh4WEhqQnpNYWt1VFdMSm5WUXVNVDlaN0RwTkU3U2F2OTN0Ny1RVnJTeEZyZVZiSlRHMHlfQlZQQVJKSmNPTXVtOUM4R3k3RXRINnlqdXk0alY4VVJuSEREUVZmc19oajZBYW1sQ2MtZUJHRTFacUNJeDBEQTVYMHNsNHVlTXZaajNwWkFoaUxxenVmMlB1QnQ4SnhNSFBCbUlJYWxKVGFWZmktWXfSAdcBQVVfeXFMTUN2OFNWUXVwQl9XZGhMUjZtWVRhWENSN1A3OWFpNHVGY0pBWW9tNVdweG95ZU1GZW0yUk1fWGZRQVpPQk5hT29UUy1vdll0aUttbzF3aU5Sdml3QjVtb0VSQkRSYkhpNnphajZTTGpGUnlmTGZwNjBOQUFtbHBQX2hUUGhNb1ZRb0huQV9lSEZxLW96YnBXZk85X19sZmFydTNZS0V1QWdmVGRIQ29PWGIxb3JJQUtmV3h4S2tIWk5KSmk1ZU9lQ05oM3MxVGk4dFZXZzRQYnc?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1796962537,
       "titulo": "Australia aprueba la expansión masiva de una mina de carbón a pesar de los objetivos climáticos.",
@@ -884,21 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1792078332,
-      "titulo": "Steel prices hit 4-yr high on rise in cost amid strong demand - TradingView",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGR3MEFabG42V3lkajRoOTVaWFU3SGZpSWNWYlhwVVdvYlY0RW5KQm1GUWNpeUhCc0JZLTVyMWdTV0xTamxEb1RJRmxWck1xNXFRSndwd2QwNWtRQ3YyOWtKbVFMTjB1MkJPaDg0b0IzUnFKQ2xZSzRBZFNRVDlMRkxyUzB6TUY4YjNaTTNyOWJqQ1JKU3dZV29uNWFGTERLMnRHQk1DOWRTS3",
-      "fuente": "TradingView",
-      "fecha": "2026-09-21T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGR3MEFabG42V3lkajRoOTVaWFU3SGZpSWNWYlhwVVdvYlY0RW5KQm1GUWNpeUhCc0JZLTVyMWdTV0xTamxEb1RJRmxWck1xNXFRSndwd2QwNWtRQ3YyOWtKbVFMTjB1MkJPaDg0b0IzUnFKQ2xZSzRBZFNRVDlMRkxyUzB6TUY4YjNaTTNyOWJqQ1JKU3dZV29uNWFGTERLMnRHQk1DOWRTS3dqcTFHS0hsRE1pdHJB?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
       ]
     }
   ]
