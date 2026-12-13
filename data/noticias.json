@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-12T04:00:20.141940",
+  "ultima_actualizacion": "2026-12-13T02:38:11.387997",
   "noticias": [
+    {
+      "id": 1797129491,
+      "titulo": "Los compradores de carbón de China resisten las demandas de exención en nuevos acuerdos con Indonesia",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Los compradores de carbón de China resisten las demandas de exención en nuevos acuerdos con Indonesia",
+      "fuente": "País Minero",
+      "fecha": "2026-12-13T02:38:11.386397",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32931:los-compradores-de-carbon-de-china-resisten-las-demandas-de-exencion-en-nuevos-a-20261110160254&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1797129489,
+      "titulo": "Bharat Coking Coal Limited anuncia cambios en su dirección con efectos a partir del 11 de diciembre de 2026 - MarketScreener España",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzJIdWN6SllCS3hSSnNBaWZUSUZKd1JqRnJwR1dQa3B0c2czWjRwaWJScXo2OW1SR3JYRVhZOTdVeWpDZXNVLUw2YjAyOUoyZXlCb2hyWVItOVNkZDBYRFpzNlBxRWJYR0Nmd3lQeHJobWwwQzF4YXpaZDZaRkhzZ3Ixa1NJVFdZOW1TNTBfX214bEg0Sm01bUxzcTNEZnZCaTl2NlotZ2tfUU",
+      "fuente": "MarketScreener España",
+      "fecha": "2026-12-11T14:37:27",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzJIdWN6SllCS3hSSnNBaWZUSUZKd1JqRnJwR1dQa3B0c2czWjRwaWJScXo2OW1SR3JYRVhZOTdVeWpDZXNVLUw2YjAyOUoyZXlCb2hyWVItOVNkZDBYRFpzNlBxRWJYR0Nmd3lQeHJobWwwQzF4YXpaZDZaRkhzZ3Ixa1NJVFdZOW1TNTBfX214bEg0Sm01bUxzcTNEZnZCaTl2NlotZ2tfUUxIRFVVY1NGUmxkNDZtX0E0M3lySU9YbUlNMW55a25KUkpIQU0wV3UwWmYxYUY2NVBVWWxKYjAyQjhSUWhCMnZn?oc=5",
+      "tags": [
+        "mercado",
+        "coking coal price"
+      ]
+    },
     {
       "id": 1797048020,
       "titulo": "Heritage walk takes participants to landmarks linked to Mahatma - The Times of India",
@@ -866,36 +896,6 @@
       "mineral": "carbon_energetico",
       "sentimiento": "neutral",
       "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32274:pequenas-fabricas-indias-enfrentan-apagones-a-medida-que-caen-las-reservas-de-ca-20261012150305&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1792163926,
-      "titulo": "Demanda interna de carbón en Colombia cae a mínimos y abre paso a un posible repunte en 2026 - Portafolio.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPelBqeXVaTjFIWlNCWDctb3RNNS1HV0U4YW9xcDctV0FPRDVuVHJrcXFKQ1phYlg3enZLMThCaF95QlBOdVpoUUVOakFDX3ZKSVlyRkwta1BwX1hvQlFkTzJsdUZFQ2JEb0lSd1FfSjRIVmFwalNEM0gxc1lxeXd0OHN0OEQ1UGQzcnFTV25DTzRVTElyRTNDb1hJVHlNWXlFdVl4M1lMX0ZmaG",
-      "fuente": "Portafolio.co",
-      "fecha": "2026-04-29T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPelBqeXVaTjFIWlNCWDctb3RNNS1HV0U4YW9xcDctV0FPRDVuVHJrcXFKQ1phYlg3enZLMThCaF95QlBOdVpoUUVOakFDX3ZKSVlyRkwta1BwX1hvQlFkTzJsdUZFQ2JEb0lSd1FfSjRIVmFwalNEM0gxc1lxeXd0OHN0OEQ1UGQzcnFTV25DTzRVTElyRTNDb1hJVHlNWXlFdVl4M1lMX0ZmaGNuRFdzU3ktemJxdlpEUFlERXZVSVFlMHlHT1NF0gHMAUFVX3lxTE8tci1maUQtTC1STGVWTnphb2lwLVF0NnlTRFdTakNaVnVaTkFfUW9OT096LUtXUlFsZDdlNWNrWDh0R3Q3Z3FLMUtoWWprZ1JTdFdBNlJpMndHR2k4cmpndmMzX2NSTXZIVVlEZ1h3VExxSDU4bE9HTkFoOXQ1d1ViV0RMNFpZLWo2Y1VQWEZCUVNjUWt1dExSSk1JdGhDQlZHaFVyNXpjLXpxMzZfSHI2MjVRMWhmbDh3TXV1UnVqanNqamZLMlZjdnp2VA?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1792078333,
-      "titulo": "Estas son las compañías que operan en Colombia y que más han exportado carbón en lo que va de 2026",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Estas son las compañías que operan en Colombia y que más han exportado carbón en lo que va de 2026",
-      "fuente": "País Minero",
-      "fecha": "2026-10-15T15:32:13.833913",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32091:estas-son-las-companias-que-operan-en-colombia-y-que-mas-han-exportado-carbon-en-20261003150137&catid=116&Itemid=10001",
       "tags": [
         "carbón",
         "país minero"
