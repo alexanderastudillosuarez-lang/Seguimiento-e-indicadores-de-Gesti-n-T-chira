@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-13T02:38:11.387997",
+  "ultima_actualizacion": "2026-12-14T02:23:01.118909",
   "noticias": [
+    {
+      "id": 1797214981,
+      "titulo": "El renacimiento del carbón de Trump le cuesta a los estadounidenses más de lo esperado",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: El renacimiento del carbón de Trump le cuesta a los estadounidenses más de lo esperado",
+      "fuente": "País Minero",
+      "fecha": "2026-12-14T02:23:01.118015",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33209:el-renacimiento-del-carbon-de-trump-le-cuesta-a-los-estadounidenses-mas-de-lo-es-20261121160242&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1797214979,
+      "titulo": "Andrey Guryev • Net Worth, PhosAgro, Family & Yachts - SuperYachtFan",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZTFljZHBMblozTzVBNU1QSTZSMGFKQk43ZXppc2NYLUxBeGRqRGRnR0h3REVfeDktM2dPNXBmazhjakNxUWxxWFJjZk9IeU04a3ZjOGE0SHRCNDJsTTh0Z0FwNC1odw?oc=5\" target=\"_blank\">Andrey Guryev • Net Worth, PhosAgro, Family & Yachts</a>  <font color",
+      "fuente": "SuperYachtFan",
+      "fecha": "2026-11-11T08:00:00",
+      "categoria": "fosfatos",
+      "mineral": "roca_fosfatica",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZTFljZHBMblozTzVBNU1QSTZSMGFKQk43ZXppc2NYLUxBeGRqRGRnR0h3REVfeDktM2dPNXBmazhjakNxUWxxWFJjZk9IeU04a3ZjOGE0SHRCNDJsTTh0Z0FwNC1odw?oc=5",
+      "tags": [
+        "mercado",
+        "phosphate rock price"
+      ]
+    },
     {
       "id": 1797129491,
       "titulo": "Los compradores de carbón de China resisten las demandas de exención en nuevos acuerdos con Indonesia",
@@ -866,36 +896,6 @@
       "mineral": "carbon_energetico",
       "sentimiento": "neutral",
       "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32254:australia-aprueba-la-extension-de-una-mina-de-carbon-gigante-a-pesar-de-los-comp-20261011150137&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1792246011,
-      "titulo": "Carbón: el oscuro destino de un negocio pujante, tras el cierre de los puentes en Táchira - laopinion.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNjc1Q1o0ZjV3cnRZaGExem51YXBlQ0kwLXJIZ0xFTVYzWXJfcmNSVkZXRGoyVTNfei04UlJMR0pXOXJHT0NOX2JOUXQtNDF3M1d0ZmJqY3hOZG1oUnNtN05NcWt3V29YM19oQWljTDBQRkN3WFI0WFRORE9ZTHY4S25jR1ZKa3N1dFg2eFg2MTcyOW1Gci13TmEzTUpyLUs0TkpmMUZndTdjdW",
-      "fuente": "laopinion.co",
-      "fecha": "2021-06-12T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNjc1Q1o0ZjV3cnRZaGExem51YXBlQ0kwLXJIZ0xFTVYzWXJfcmNSVkZXRGoyVTNfei04UlJMR0pXOXJHT0NOX2JOUXQtNDF3M1d0ZmJqY3hOZG1oUnNtN05NcWt3V29YM19oQWljTDBQRkN3WFI0WFRORE9ZTHY4S25jR1ZKa3N1dFg2eFg2MTcyOW1Gci13TmEzTUpyLUs0TkpmMUZndTdjdWFRSzdpc0c2a2xhZC1m?oc=5",
-      "tags": [
-        "mercado",
-        "site:laopinion.co minería carbón Táchira"
-      ]
-    },
-    {
-      "id": 1792163928,
-      "titulo": "Pequeñas fábricas indias enfrentan apagones a medida que caen las reservas de carbón",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Pequeñas fábricas indias enfrentan apagones a medida que caen las reservas de carbón",
-      "fuente": "País Minero",
-      "fecha": "2026-10-16T15:18:48.167647",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32274:pequenas-fabricas-indias-enfrentan-apagones-a-medida-que-caen-las-reservas-de-ca-20261012150305&catid=116&Itemid=10001",
       "tags": [
         "carbón",
         "país minero"
