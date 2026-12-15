@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-14T02:23:01.118909",
+  "ultima_actualizacion": "2026-12-15T08:24:06.350029",
   "noticias": [
+    {
+      "id": 1797323046,
+      "titulo": "El conflicto en Oriente Medio impulsa el retorno de la generación de energía a partir del carbón - World Bank Blogs",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGNHRjRacXpVY29mYTRuRlM1enIwZm53N1dIZVN3TXVsTWlib19OMkFwcFBYSWFDZERGc0ktY2V1Q2F5anZ1MFk4S1ktWHFYXy1NbzVlbW5GcGhfS1I5RnRVemNuWEh3QzB4QkJYY0FrZzBlcnBHYjExYmF1LVFXNzFTZXdGLWZmZ1FVRkhMWkp4VGZ2MmNhYjljMjI4SzNpaVRoWmtwMzJRQz",
+      "fuente": "World Bank Blogs",
+      "fecha": "2026-06-17T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSGNHRjRacXpVY29mYTRuRlM1enIwZm53N1dIZVN3TXVsTWlib19OMkFwcFBYSWFDZERGc0ktY2V1Q2F5anZ1MFk4S1ktWHFYXy1NbzVlbW5GcGhfS1I5RnRVemNuWEh3QzB4QkJYY0FrZzBlcnBHYjExYmF1LVFXNzFTZXdGLWZmZ1FVRkhMWkp4VGZ2MmNhYjljMjI4SzNpaVRoWmtwMzJRQzNidW1NMFpYbzlKLUdTSlcwRi0tRDB0M3FkQlB1SW5yVm1jZw?oc=5",
+      "tags": [
+        "mercado",
+        "precio carbón térmico"
+      ]
+    },
     {
       "id": 1797214981,
       "titulo": "El renacimiento del carbón de Trump le cuesta a los estadounidenses más de lo esperado",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "coking coal price"
-      ]
-    },
-    {
-      "id": 1792246012,
-      "titulo": "Australia aprueba la extensión de una mina de carbón gigante a pesar de los compromisos de París",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Australia aprueba la extensión de una mina de carbón gigante a pesar de los compromisos de París",
-      "fuente": "País Minero",
-      "fecha": "2026-10-17T14:06:52.709569",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32254:australia-aprueba-la-extension-de-una-mina-de-carbon-gigante-a-pesar-de-los-comp-20261011150137&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
