@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-15T08:24:06.350029",
+  "ultima_actualizacion": "2026-12-16T04:58:31.642512",
   "noticias": [
+    {
+      "id": 1797397111,
+      "titulo": "Colombia exporta 17% más carbón y busca recuperar un mercado clave en el exterior - AgroLatam",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxPbG1jaVNKNFpITHlwMTFzVGlna1E5ak04UzdETFBNVE5hZ1I5RzdzZjFiOXA3TlRwbXladk1aYk5XZTg2ZElzS3ZCeXlZb09EMDdkUzRLbnpWRjlKdkRLSzhVVnNuNXlrSWpRZmtObTlZSHZHZzJtRW40QUMtejdvRzBPWmFHd1FXZEstdmk0VW9xY2hQdm5LRHFPdnE2Qjd5bE9mM1dQMjM0N2",
+      "fuente": "AgroLatam",
+      "fecha": "2026-09-24T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbG1jaVNKNFpITHlwMTFzVGlna1E5ak04UzdETFBNVE5hZ1I5RzdzZjFiOXA3TlRwbXladk1aYk5XZTg2ZElzS3ZCeXlZb09EMDdkUzRLbnpWRjlKdkRLSzhVVnNuNXlrSWpRZmtObTlZSHZHZzJtRW40QUMtejdvRzBPWmFHd1FXZEstdmk0VW9xY2hQdm5LRHFPdnE2Qjd5bE9mM1dQMjM0N2ZXdVJyRDlUQmtnUU5TZWlyd2pZSDJobTVGSWM0?oc=5",
+      "tags": [
+        "mercado",
+        "precio carbón térmico"
+      ]
+    },
     {
       "id": 1797323046,
       "titulo": "El conflicto en Oriente Medio impulsa el retorno de la generación de energía a partir del carbón - World Bank Blogs",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "minería carbón Táchira Venezuela"
-      ]
-    },
-    {
-      "id": 1792333406,
-      "titulo": "Precio de acciones, noticias, cotización e historial de Alpha Metallurgical Resources, Inc. (AMR) - Yahoo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Cb055RHJFTDlmenh5eE55T0ZJTUJlTUZ0MHQ0NFBLZy1DaUFJa3ZNdjhQeS03NWlya2V0QkpyaG9JSjZ6RlJrVW11WWJUczdE?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Alpha Metallurgical Resources, Inc. (AMR)</",
-      "fuente": "Yahoo",
-      "fecha": "2017-05-13T06:21:26",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Cb055RHJFTDlmenh5eE55T0ZJTUJlTUZ0MHQ0NFBLZy1DaUFJa3ZNdjhQeS03NWlya2V0QkpyaG9JSjZ6RlJrVW11WWJUczdE?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
       ]
     }
   ]
