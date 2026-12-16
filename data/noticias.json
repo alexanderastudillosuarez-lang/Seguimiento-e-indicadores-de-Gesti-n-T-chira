@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-16T04:58:31.642512",
+  "ultima_actualizacion": "2026-12-16T20:12:14.786550",
   "noticias": [
+    {
+      "id": 1797451934,
+      "titulo": "Producción de carbón y coque metalúrgico ha mermado en Colombia por coronavirus - Valora Analitik",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXFZSS1idWFuSnFiV3YzUVFxbEFkZ1NpTWNmU1A5d3BkU1JyM18ydF9VcVY2cENUX3p6WWZNcUpMd0dpV1NGMWY5R3VoOEp0TU02c0EzRmItTTh6cGx3Y0JOcUpFUV9pUDJMT2lLWkRHUG04cFR3VFd3bkNGWU9MZU0tckJMdkROOVM1cWR1S1dJSDM4cGVocG92NHhSSmhxQTJ4b2NLcmFRSE",
+      "fuente": "Valora Analitik",
+      "fecha": "2020-03-25T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdXFZSS1idWFuSnFiV3YzUVFxbEFkZ1NpTWNmU1A5d3BkU1JyM18ydF9VcVY2cENUX3p6WWZNcUpMd0dpV1NGMWY5R3VoOEp0TU02c0EzRmItTTh6cGx3Y0JOcUpFUV9pUDJMT2lLWkRHUG04cFR3VFd3bkNGWU9MZU0tckJMdkROOVM1cWR1S1dJSDM4cGVocG92NHhSSmhxQTJ4b2NLcmFRSExDWlRCatIBtgFBVV95cUxOV0lVWFNwRlE5Mlpxb1pteC1SWGtlSXY5Qk9BRlkzYXdfbDBqdTBHVVJTeTFnTFVrRDUwUUNEYWtyY3czV3R6N2JDUFRoMy1KR2tJc3pxZ2hxc3lrUUZvWjBvaTRlbGx1al93ZVBsa2x4MU9wWXhpYkpRQzdXZU9EX1lyb3EzT2hLSXl1REZ0UkJrOTIxTVhDdWpWNUNyZ0FMQmdRaFlkWlVOdDFuMUlHSC04MUhPdw?oc=5",
+      "tags": [
+        "mercado",
+        "carbón coquizable metalúrgico"
+      ]
+    },
     {
       "id": 1797397111,
       "titulo": "Colombia exporta 17% más carbón y busca recuperar un mercado clave en el exterior - AgroLatam",
@@ -884,21 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1792430584,
-      "titulo": "Táchira da los primeros pasos para la industrialización de la fosforita y el carbón - Diario de Los Andes",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxPRG4xMV9zMUNsX3JaRXIyS2tGdDE2V1k2MlB0Qm1DUUx0S01SSjA5aUU1cGRKWkR3ME9Wdy1pRldseGwwVC02NmVsaDRkZGhMcGhZMnR5U1NOQUdiQ1FnTWFmMVd2WW42Zi1qTnkxR0JaaE5JaW4wR2thenVDeFlMMFU0TjJ6Z2hLWW5vTWZaZ19JN1o2WkNPRm16UDdjT0w3VDRHM0p0TDZWLW",
-      "fuente": "Diario de Los Andes",
-      "fecha": "2022-03-17T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRG4xMV9zMUNsX3JaRXIyS2tGdDE2V1k2MlB0Qm1DUUx0S01SSjA5aUU1cGRKWkR3ME9Wdy1pRldseGwwVC02NmVsaDRkZGhMcGhZMnR5U1NOQUdiQ1FnTWFmMVd2WW42Zi1qTnkxR0JaaE5JaW4wR2thenVDeFlMMFU0TjJ6Z2hLWW5vTWZaZ19JN1o2WkNPRm16UDdjT0w3VDRHM0p0TDZWLW1hZlVzZmlVVdIBuAFBVV95cUxOaExhV1A1Y1VCUEZ3V1JpT0h6ZEZqRzZESXJmb3oxelZqaFZ0aU1aOWRjZFQ2UU5fRWZnclhtMWJhblJWdl9qOUZWbHdreEhBMmF1MDY5RDZGekdCMG1nTVd6UDhPOFZtMzI3S0JRZzAzVzIzYkFBc3FLMldNWnh3bDRXV2plaGVQT081NThhWmtaNmZOVy1kOUJaTUJhYldCdmhLTzhaQ2dCcTJhbG1hWXRjeHBDRE5P?oc=5",
-      "tags": [
-        "mercado",
-        "minería carbón Táchira Venezuela"
       ]
     }
   ]
