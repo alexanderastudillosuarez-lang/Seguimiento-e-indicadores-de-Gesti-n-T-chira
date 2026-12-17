@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-16T20:12:14.786550",
+  "ultima_actualizacion": "2026-12-17T17:08:36.315281",
   "noticias": [
+    {
+      "id": 1797527316,
+      "titulo": "U.S. and India sign trade deal targeting $500B in annual trade - TradingView",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2VCTlBPX0puXy0wRUJrSkZ5Wk45MHlXWFFTcHYxWFlGekNmd2Z6d0VMV3dMSklaYnRfVENGcmZOYjJlSldkRVBTVl90anlwVFJ5X1N5bUhTTmdoOVR3V1FRNEZMbmxyWXZ6djRKcGQzRDNyeG95M2gtNWhqd3ZvdXV5NUlmb3Q3MVlBOHdlaFZQdFdtcHJpLWdxZ3djX2F6Wk85NVNLd0ZILV",
+      "fuente": "TradingView",
+      "fecha": "2026-12-15T07:21:47",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2VCTlBPX0puXy0wRUJrSkZ5Wk45MHlXWFFTcHYxWFlGekNmd2Z6d0VMV3dMSklaYnRfVENGcmZOYjJlSldkRVBTVl90anlwVFJ5X1N5bUhTTmdoOVR3V1FRNEZMbmxyWXZ6djRKcGQzRDNyeG95M2gtNWhqd3ZvdXV5NUlmb3Q3MVlBOHdlaFZQdFdtcHJpLWdxZ3djX2F6Wk85NVNLd0ZILVFVUklhU3h0QVBHaFMxM2NYZ3RmRQ?oc=5",
+      "tags": [
+        "mercado",
+        "coking coal price"
+      ]
+    },
     {
       "id": 1797451934,
       "titulo": "Producción de carbón y coque metalúrgico ha mermado en Colombia por coronavirus - Valora Analitik",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "coking coal price"
-      ]
-    },
-    {
-      "id": 1792430586,
-      "titulo": "La demanda global de carbón aumenta a medida que se agudiza la escasez de GNL",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La demanda global de carbón aumenta a medida que se agudiza la escasez de GNL",
-      "fuente": "País Minero",
-      "fecha": "2026-10-19T17:23:06.441637",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32283:la-demanda-global-de-carbon-aumenta-a-medida-que-se-agudiza-la-escasez-de-gnl-20261013050230&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
