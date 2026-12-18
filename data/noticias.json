@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-17T17:08:36.315281",
+  "ultima_actualizacion": "2026-12-18T16:39:41.911380",
   "noticias": [
+    {
+      "id": 1797611981,
+      "titulo": "El Pentágono respalda la comercialización de la tecnología de conversión de carbón a grafito en EE. UU. con 13 millones de dólares",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: El Pentágono respalda la comercialización de la tecnología de conversión de carbón a grafito en EE. UU. con 13 millones de dólares",
+      "fuente": "País Minero",
+      "fecha": "2026-12-18T16:39:41.910307",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33802:el-pentagono-respalda-la-comercializacion-de-la-tecnologia-de-conversion-de-carb-20261217060722&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1797611980,
+      "titulo": "Por cada $100 que cae el dólar, el sector del carbón pierde cerca de $450.000 millones - LaRepublica.co",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNal84aGw4ZVRDaHB2VEQxVzk4Q09yR1NucnRuMUJxUEhNcW0tMmFwWGIzZ1FPcndmVFlkN1d5UDZ2VFlEYmV1cVFybC1YcDJ0UW5kNmdqMVdLX0ZzQUNtRVExRUtSVXdTSzNEWFpEbUJoT3V1Ny0xREZ3WVR1VHdSX3VWSUpQRHJBekREZ1hIRFJiRGxpeGdodzZCYWpUZHc4NnVST0RVZG5YdD",
+      "fuente": "LaRepublica.co",
+      "fecha": "2026-10-29T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNal84aGw4ZVRDaHB2VEQxVzk4Q09yR1NucnRuMUJxUEhNcW0tMmFwWGIzZ1FPcndmVFlkN1d5UDZ2VFlEYmV1cVFybC1YcDJ0UW5kNmdqMVdLX0ZzQUNtRVExRUtSVXdTSzNEWFpEbUJoT3V1Ny0xREZ3WVR1VHdSX3VWSUpQRHJBekREZ1hIRFJiRGxpeGdodzZCYWpUZHc4NnVST0RVZG5YdDg1bWRzRHVtbnlxbjdqdC0tNEZheWMtc1dJbkHSAcYBQVVfeXFMTTZpWEYxMW1CaGNQMW9MR20tZ096cGNMM0NpeUJJZFFUUHFOQ21HemRKUlpnOEhNcVpQRVlFNkhsbzIwT3p3YzRrQXJ3QkhPWDRpSVJSdUo2TGpLN2RhSzd0VnFHRXVrVkJTRDlrQjNicDJTOTRGMU5sSUZqUVRtRnFyRXhxZk01ZGtnbnJGOVdwRHZTVXJUamMtMThxYVFPWm54UU1SX2dOd3RINWJocFV4bUxZRzdzV3c4MTQ0UkJkRG5Ncjl3?oc=5",
+      "tags": [
+        "mercado",
+        "precio carbón térmico"
+      ]
+    },
     {
       "id": 1797527316,
       "titulo": "U.S. and India sign trade deal targeting $500B in annual trade - TradingView",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1792510534,
-      "titulo": "La Corte Suprema de Australia Bloquea la Expansión de una Gran Mina de Carbón por Emisiones",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La Corte Suprema de Australia Bloquea la Expansión de una Gran Mina de Carbón por Emisiones",
-      "fuente": "País Minero",
-      "fecha": "2026-10-20T15:35:34.772330",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32167:la-corte-suprema-de-australia-bloquea-la-expansion-de-una-gran-mina-de-carbon-po-20261007050415&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1792510533,
-      "titulo": "JSW: Restructuring targets cost cuts, higher coking coal output, and a 30% emissions reduction by 2030 - TradingView",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPaXRLV0hReGVoV1p5N09VektKOGRjWU85MW12VEU3bWJGTzI2Q3Z2SlVWMnJfSUhMOVltOUlDWTFucUZWQ1VEWEZucEc4dUhjMmEwaUhVSmxNRWg2dDMweHJnVlRVV2FrOF9qUDZ0LXBQV3l2Y1FTZXFFajkwRXVnbzVid09CZTJhTGZNV0pXV2dVdnpnWkpSTDFUTFl5a29kZEs1d0VjSGhldl",
-      "fuente": "TradingView",
-      "fecha": "2026-09-29T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPaXRLV0hReGVoV1p5N09VektKOGRjWU85MW12VEU3bWJGTzI2Q3Z2SlVWMnJfSUhMOVltOUlDWTFucUZWQ1VEWEZucEc4dUhjMmEwaUhVSmxNRWg2dDMweHJnVlRVV2FrOF9qUDZ0LXBQV3l2Y1FTZXFFajkwRXVnbzVid09CZTJhTGZNV0pXV2dVdnpnWkpSTDFUTFl5a29kZEs1d0VjSGhldlBxaXV0bko5NEJtNGJKYjBZbW5PN3dfRHg3c2lsVUtvTTVwOWg2enljRU5QWWN4cnFZY0NwWUhNd1dkeUVJUDhJamd2WExIY0hmSFhMdDJmNDFkdGNQcENwbnlMbW52bFds?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
       ]
     }
   ]
