@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-18T16:39:41.911380",
+  "ultima_actualizacion": "2026-12-19T15:44:31.584977",
   "noticias": [
+    {
+      "id": 1797695071,
+      "titulo": "La producción de carbón de China alcanza un máximo de seis meses ante el aumento de la demanda invernal",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La producción de carbón de China alcanza un máximo de seis meses ante el aumento de la demanda invernal",
+      "fuente": "País Minero",
+      "fecha": "2026-12-19T15:44:31.583764",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33748:la-produccion-de-carbon-de-china-alcanza-un-maximo-de-seis-meses-ante-el-aumento-20261215060434&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1797695069,
+      "titulo": "India impuso restricciones a las importaciones de coque metalúrgico o carbón coquizable de Colombia - Halcones y Palomas",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGRrdVZtQ0JidFVMRlR1b1ppWDBTeGJESUMwb2Q5bm54bG5SU0podm9ib1hxYl83eERjWnRfUEpja2M1NXdPVEtncWlZUzNRaFBJTXM1aV9PRUZsN2dvUkFRWUpFbXkxZDhMTkdnWEMtTmRRY2x5b08xRmJIR255bDZjMmN5WlZBTTM1bjFLaHFLbnBvT1ktQ0lwdndEZWpYYzV6eDlWQzBYeW",
+      "fuente": "Halcones y Palomas",
+      "fecha": "2024-12-26T08:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMGRrdVZtQ0JidFVMRlR1b1ppWDBTeGJESUMwb2Q5bm54bG5SU0podm9ib1hxYl83eERjWnRfUEpja2M1NXdPVEtncWlZUzNRaFBJTXM1aV9PRUZsN2dvUkFRWUpFbXkxZDhMTkdnWEMtTmRRY2x5b08xRmJIR255bDZjMmN5WlZBTTM1bjFLaHFLbnBvT1ktQ0lwdndEZWpYYzV6eDlWQzBYeWZ5X1dVRDB3bVJMQzJMR0hnaE9MTU1WNHo5ZnJBeTlHVUJvZEFQTmhFZTl6SQ?oc=5",
+      "tags": [
+        "mercado",
+        "carbón coquizable metalúrgico"
+      ]
+    },
     {
       "id": 1797611981,
       "titulo": "El Pentágono respalda la comercialización de la tecnología de conversión de carbón a grafito en EE. UU. con 13 millones de dólares",
@@ -866,36 +896,6 @@
       "mineral": "carbon_energetico",
       "sentimiento": "neutral",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaE9FZ1VkMnB1bTF6QnpvNE8tT2dEblE3UjdqM2dKRVB1WlN5cnJPQ3ZWSC1sSXQwa2VJNGhZa1RZOHEwQkNUTE1uVVNSZVpaNDVQMkhudnNnNV9ab042YkpyNDVGNHg2NWc4cHFqendQeVZxdWhrd3RRLVZ5RU9vSlhUSzV3TXJsdXJzUjRhakhaQlNrZHNaa09oNm5EY1B1WWdNN2hxaDkzM0oxUG9peHFIRGN2RXQ3Znc?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1792597978,
-      "titulo": "La producción de carbón en China cae un 6.8% ante el aumento de temores por el suministro invernal",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La producción de carbón en China cae un 6.8% ante el aumento de temores por el suministro invernal",
-      "fuente": "País Minero",
-      "fecha": "2026-10-21T15:52:58.542821",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32418:la-produccion-de-carbon-en-china-cae-un-68-ante-el-aumento-de-temores-por-el-sum-20261019050148&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1792597977,
-      "titulo": "Penalizaciones al consumo de energía elevarían hasta 10% los costos de producir carbón en Colombia: Fenalcarbón - Portafolio.co",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdjRSblBJaVNyQUNfUERoWHhKekZlbWdnSUVqUC1vb3BsRGFEUkE1bDlJYnhIVFBQd2NQaXhkUzh5RG5maXpyUXgxQlN2RHdvVGtQNjhkMTQzWnRiTmoyc2VVZzRYa3VZSE05RXhVc2prN1I2RHFJLU5vZWNWMllENllGX2NzT2dZOXppNEtxbFY2X3pTRFpQWkpIOG90cjVrSmVfWFdzUHBONG",
-      "fuente": "Portafolio.co",
-      "fecha": "2026-10-19T15:28:37",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdjRSblBJaVNyQUNfUERoWHhKekZlbWdnSUVqUC1vb3BsRGFEUkE1bDlJYnhIVFBQd2NQaXhkUzh5RG5maXpyUXgxQlN2RHdvVGtQNjhkMTQzWnRiTmoyc2VVZzRYa3VZSE05RXhVc2prN1I2RHFJLU5vZWNWMllENllGX2NzT2dZOXppNEtxbFY2X3pTRFpQWkpIOG90cjVrSmVfWFdzUHBONGpRZXpXWEdMTk9oUTh3QjVVTDdEcmFSc0NSTXNVRFhDXzJ1cGxVVThPbmVlVjdzQkk5RHMxQ1lXZF_SAeoBQVVfeXFMTlo3dVFjcVR6TlM1SXlET2FKQ294emlMVk5OSU90RTZJNUhRdVJJclpOdTAtcGVQMWFZaVZsaGhPbTdvc3FlNHFCRlZDTkFWYUpFN01Za0duZDdxTF9GQ0ZXbFZzWWFLbWlNTVBYYjBnajBMalJyV1RibW01enhBYmJQa2tfLXd4Zlhmd1hDaU4wQ0lqTEtsVnVsRHNDYlNidEhocG9DVjB5TEFoV21rUVBOWkJrU0RiWG95NDE0SW9KZ0NQd0tCQVdyeDd5TnpTTTRPOFJwTXJZbTVyWnh3ZDZLTEF5bTNxNkFn?oc=5",
       "tags": [
         "mercado",
         "precio carbón térmico"
