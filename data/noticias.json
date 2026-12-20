@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-19T15:44:31.584977",
+  "ultima_actualizacion": "2026-12-20T16:00:24.261871",
   "noticias": [
+    {
+      "id": 1797782424,
+      "titulo": "Precio de acciones, noticias, cotización e historial de Peabody Energy Corporation (BTU) - Yahoo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeHBZZzdrMjJQUFFfODY2RGRjU1dqZFVYRE9PVkJ5SVdoa2l0ejIxcFE4SWN0UFFzdmZCTXB3a2ZBS01mTENaMHh3aHg0Rm1N?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Peabody Energy Corporation (BTU)</a>  <font",
+      "fuente": "Yahoo",
+      "fecha": "2017-05-08T18:46:55",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xeHBZZzdrMjJQUFFfODY2RGRjU1dqZFVYRE9PVkJ5SVdoa2l0ejIxcFE4SWN0UFFzdmZCTXB3a2ZBS01mTENaMHh3aHg0Rm1N?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1797695071,
       "titulo": "La producción de carbón de China alcanza un máximo de seis meses ante el aumento de la demanda invernal",
@@ -884,21 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1792684167,
-      "titulo": "El carbón vuelve a subir: ¿qué pasa y por qué Colombia y Norte de Santander no lo aprovechan? - La Opinión Cúcuta",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQaE9FZ1VkMnB1bTF6QnpvNE8tT2dEblE3UjdqM2dKRVB1WlN5cnJPQ3ZWSC1sSXQwa2VJNGhZa1RZOHEwQkNUTE1uVVNSZVpaNDVQMkhudnNnNV9ab042YkpyNDVGNHg2NWc4cHFqendQeVZxdWhrd3RRLVZ5RU9vSlhUSzV3TXJsdXJzUjRhakhaQlNrZHNaa09oNm5EY1B1WWdNN2hxaDkzM0",
-      "fuente": "La Opinión Cúcuta",
-      "fecha": "2026-04-30T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaE9FZ1VkMnB1bTF6QnpvNE8tT2dEblE3UjdqM2dKRVB1WlN5cnJPQ3ZWSC1sSXQwa2VJNGhZa1RZOHEwQkNUTE1uVVNSZVpaNDVQMkhudnNnNV9ab042YkpyNDVGNHg2NWc4cHFqendQeVZxdWhrd3RRLVZ5RU9vSlhUSzV3TXJsdXJzUjRhakhaQlNrZHNaa09oNm5EY1B1WWdNN2hxaDkzM0oxUG9peHFIRGN2RXQ3Znc?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
       ]
     }
   ]
