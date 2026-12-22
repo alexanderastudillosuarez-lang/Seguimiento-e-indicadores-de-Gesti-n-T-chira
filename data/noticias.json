@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-21T20:07:31.993554",
+  "ultima_actualizacion": "2026-12-22T17:53:46.979779",
   "noticias": [
+    {
+      "id": 1797962026,
+      "titulo": "Febrero de 1983: 40 años después - La Opinión Cúcuta",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE0tc0ptajdwNWNpcmE2d1FVcEpSek0zcTZneE1uRUdwNnEtS3F3Z0o4aFZIbDFQclRCakpKaEN2WEtWWkhhbjdQaWVjMkhIdnhHbTRWOVNNTHZHbmhjVld0WXpWX212NzRsX0ltSjJCZ1ZocHc?oc=5\" target=\"_blank\">Febrero de 1983: 40 años después</a>  <font color=\"#",
+      "fuente": "La Opinión Cúcuta",
+      "fecha": "2026-12-12T09:00:00",
+      "categoria": "geopolitica",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0tc0ptajdwNWNpcmE2d1FVcEpSek0zcTZneE1uRUdwNnEtS3F3Z0o4aFZIbDFQclRCakpKaEN2WEtWWkhhbjdQaWVjMkhIdnhHbTRWOVNNTHZHbmhjVld0WXpWX212NzRsX0ltSjJCZ1ZocHc?oc=5",
+      "tags": [
+        "mercado",
+        "site:laopinion.co minería carbón Táchira"
+      ]
+    },
     {
       "id": 1797883651,
       "titulo": "La crisis que apaga el carbón de Norte de Santander - El Tiempo",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "coking coal price"
-      ]
-    },
-    {
-      "id": 1792770035,
-      "titulo": "#RíoTáchiraEnvenenado: una cuenca binacional que agoniza en silencio en Colombia - Mongabay Latam",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWExVlpfbi1iNmtsWjhuaC1iY2tHNGhrZEVEek43NmlxNVZEek1sMzY5MnNqQ1BIaW9mOUFSTHFpQk44eG51TFZueWJmLUs2N01HMzE1eUktV2ZhRk9zYml4X3BOTG1FTTdIdGZkZmwzX25tbExEa01oX2owTjJnaFI0M0x4N1pmT054Z2VDVEtOS0Q5VWdJVw?oc=5\" target=\"_blank\">#",
-      "fuente": "Mongabay Latam",
-      "fecha": "2022-03-30T07:00:00",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUWExVlpfbi1iNmtsWjhuaC1iY2tHNGhrZEVEek43NmlxNVZEek1sMzY5MnNqQ1BIaW9mOUFSTHFpQk44eG51TFZueWJmLUs2N01HMzE1eUktV2ZhRk9zYml4X3BOTG1FTTdIdGZkZmwzX25tbExEa01oX2owTjJnaFI0M0x4N1pmT054Z2VDVEtOS0Q5VWdJVw?oc=5",
-      "tags": [
-        "mercado",
-        "minería carbón Táchira Venezuela"
       ]
     }
   ]
