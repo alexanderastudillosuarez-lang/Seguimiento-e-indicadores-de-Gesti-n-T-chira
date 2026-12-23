@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-22T17:53:46.979779",
+  "ultima_actualizacion": "2026-12-23T17:47:17.553953",
   "noticias": [
+    {
+      "id": 1798048037,
+      "titulo": "Forge Resources Reports Coal Band Exceeding 14,000 Btu/lb amid Strengthening Coal Market - TradingView",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVGNEYXowZUxJT0pXWEtUeUJ6ZlZyNFR0ZHhabzRtNmFqUEFUM2k0VU5IMm8wZmdhTlFTbV9UaXlKREVHM1ptTlVpVXFIbWdLT2drX09fcFVnZ3RWdTFRSl92UG14T3lXVEt1ZWVtYlBIZmRocGNMRXlJc3A2cHFQVG9KZzVWb0RJRzRaemxmaGhqcUgxN1BqeWt4cEtRNmR0blZHQmdEZmg4Qn",
+      "fuente": "TradingView",
+      "fecha": "2026-12-17T12:30:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVGNEYXowZUxJT0pXWEtUeUJ6ZlZyNFR0ZHhabzRtNmFqUEFUM2k0VU5IMm8wZmdhTlFTbV9UaXlKREVHM1ptTlVpVXFIbWdLT2drX09fcFVnZ3RWdTFRSl92UG14T3lXVEt1ZWVtYlBIZmRocGNMRXlJc3A2cHFQVG9KZzVWb0RJRzRaemxmaGhqcUgxN1BqeWt4cEtRNmR0blZHQmdEZmg4QnQwaTVqdS1SSFU2Z2Z2NkY0b1JCUDl1endxVXFjN1ltRm5NSlg3Nmc0aWVOV1V2MU1WWkdNN3Y0YVU?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1797962026,
       "titulo": "Febrero de 1983: 40 años después - La Opinión Cúcuta",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "thermal coal price"
-      ]
-    },
-    {
-      "id": 1792851753,
-      "titulo": "Metals prices: Argus iron ore price assessments - Argus Media",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxQRkg1ZlBJbUtYYXlmR20xenNrdmEtclZVTnV6S2F0Q29Qdm5sa1NCdTJtLWtQUjBCWllXUUd6dlpacGh0eUpfZkVFVXoyN19zdTRHZzVDcEx2RUNERGJwaUF5TUN1dG04bVFxbTR2ejdKZVUyR2RjTlItTkk3d29qOThIcw?oc=5\" target=\"_blank\">Metals prices: Argus iron ore",
-      "fuente": "Argus Media",
-      "fecha": "2024-03-08T21:26:26",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRkg1ZlBJbUtYYXlmR20xenNrdmEtclZVTnV6S2F0Q29Qdm5sa1NCdTJtLWtQUjBCWllXUUd6dlpacGh0eUpfZkVFVXoyN19zdTRHZzVDcEx2RUNERGJwaUF5TUN1dG04bVFxbTR2ejdKZVUyR2RjTlItTkk3d29qOThIcw?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
       ]
     }
   ]
