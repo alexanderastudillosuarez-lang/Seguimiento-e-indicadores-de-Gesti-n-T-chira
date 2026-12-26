@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-23T17:47:17.553953",
+  "ultima_actualizacion": "2026-12-26T16:47:53.244369",
   "noticias": [
+    {
+      "id": 1798303673,
+      "titulo": "AIE: La demanda de carbón de India superará los 1.6 mil millones de toneladas para 2031",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: AIE: La demanda de carbón de India superará los 1.6 mil millones de toneladas para 2031",
+      "fuente": "País Minero",
+      "fecha": "2026-12-26T16:47:53.243320",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33813:aie-la-demanda-de-carbon-de-india-superara-los-16-mil-millones-de-toneladas-para-20261217170549&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1798303671,
+      "titulo": "Precio de acciones, noticias, cotización e historial de Alliance Resource Partners, L.P. (ARLP) - Yahoo",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3azVXNVpPUHIxUV9yY3QwQjlqVzdyaEY4VE9mWDdGRFR6alhNSmg3ZmxvU1pIOFdBb3VkdWxrTnUwZWZPYk1RQTFRdWRtaWtIN3c?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Alliance Resource Partners, L.P. (ARLP)<",
+      "fuente": "Yahoo",
+      "fecha": "2017-05-12T04:41:47",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3azVXNVpPUHIxUV9yY3QwQjlqVzdyaEY4VE9mWDdGRFR6alhNSmg3ZmxvU1pIOFdBb3VkdWxrTnUwZWZPYk1RQTFRdWRtaWtIN3c?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1798048037,
       "titulo": "Forge Resources Reports Coal Band Exceeding 14,000 Btu/lb amid Strengthening Coal Market - TradingView",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "precio carbón térmico"
-      ]
-    },
-    {
-      "id": 1792940078,
-      "titulo": "Las importaciones de carbón de China caen un 6% mientras los precios alcanzan un máximo de casi tres años",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Las importaciones de carbón de China caen un 6% mientras los precios alcanzan un máximo de casi tres años",
-      "fuente": "País Minero",
-      "fecha": "2026-10-25T14:54:38.251953",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32320:las-importaciones-de-carbon-de-china-caen-un-6-mientras-los-precios-alcanzan-un--20261014150319&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1792940076,
-      "titulo": "Precio de acciones, noticias, cotización e historial de Core Natural Resources, Inc. (CNR) - Yahoo",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NRWN0LUZqVF82UFplUWV0Skw1VXlMamdqTElvQ3lBdXo3aG1hV3FYY0hPTmZVV1F1cXBHaVNQZDFXNWpabkZ4T0k0RkJiak9I?oc=5\" target=\"_blank\">Precio de acciones, noticias, cotización e historial de Core Natural Resources, Inc. (CNR)</a>  <fo",
-      "fuente": "Yahoo",
-      "fecha": "2017-05-31T06:55:17",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NRWN0LUZqVF82UFplUWV0Skw1VXlMamdqTElvQ3lBdXo3aG1hV3FYY0hPTmZVV1F1cXBHaVNQZDFXNWpabkZ4T0k0RkJiak9I?oc=5",
-      "tags": [
-        "mercado",
-        "thermal coal price"
       ]
     }
   ]
