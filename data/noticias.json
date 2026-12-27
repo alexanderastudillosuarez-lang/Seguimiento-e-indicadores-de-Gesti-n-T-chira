@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-26T16:47:53.244369",
+  "ultima_actualizacion": "2026-12-27T17:18:06.013424",
   "noticias": [
+    {
+      "id": 1798391886,
+      "titulo": "9 ASX income stocks for 2024 - TradingView",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmZGekJfcWhla1ZYZVdhemRTdVNlV3hxaDdNSS1jR0RHdVduYk83bW1kcDZCRWVrQXRDOW8wRmt1a0hiellrSEV4RjIxRXJmNm1NQXljYnk2OTZBSnJuR2Npc3NhSk5NMGR6b2kzeGFhUU9VaUhfXzlBMFZiRUxOVE5DRXhBazNaVld0RGkyQ0l2alU?oc=5\" target=\"_blank\">9 ASX in",
+      "fuente": "TradingView",
+      "fecha": "2023-12-11T08:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmZGekJfcWhla1ZYZVdhemRTdVNlV3hxaDdNSS1jR0RHdVduYk83bW1kcDZCRWVrQXRDOW8wRmt1a0hiellrSEV4RjIxRXJmNm1NQXljYnk2OTZBSnJuR2Npc3NhSk5NMGR6b2kzeGFhUU9VaUhfXzlBMFZiRUxOVE5DRXhBazNaVld0RGkyQ0l2alU?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1798303673,
       "titulo": "AIE: La demanda de carbón de India superará los 1.6 mil millones de toneladas para 2031",
@@ -884,21 +899,6 @@
       "tags": [
         "carbón",
         "país minero"
-      ]
-    },
-    {
-      "id": 1793117872,
-      "titulo": "Cómo invertir en carbón desde España: acciones, futuros y el debate ESG - Rankia",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTZrZTRUVGdMT0Vydi1vYUdIcTRBZUw5Q0dXN2pONVpvSXFaZW9sRXh1Ukl3SjJkSUxyamdyanVKVWI5bkl2TmF5NGdyR3ZHMkQtTFJINTZlN2pPc2xjczBGU1I3aXlvcU1jNnZvMWJMZ2tTVjAzZ3JIdG9vRGtSYVBnQjc0ZFF0NmdUWU1BRG1nLXF6dHZSSHJnSWtPTU1hOGNtb2w5RVU4Qz",
-      "fuente": "Rankia",
-      "fecha": "2026-06-07T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTZrZTRUVGdMT0Vydi1vYUdIcTRBZUw5Q0dXN2pONVpvSXFaZW9sRXh1Ukl3SjJkSUxyamdyanVKVWI5bkl2TmF5NGdyR3ZHMkQtTFJINTZlN2pPc2xjczBGU1I3aXlvcU1jNnZvMWJMZ2tTVjAzZ3JIdG9vRGtSYVBnQjc0ZFF0NmdUWU1BRG1nLXF6dHZSSHJnSWtPTU1hOGNtb2w5RVU4QzA?oc=5",
-      "tags": [
-        "mercado",
-        "precio carbón térmico"
       ]
     }
   ]
