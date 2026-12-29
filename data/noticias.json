@@ -1,6 +1,21 @@
 {
-  "ultima_actualizacion": "2026-12-27T17:18:06.013424",
+  "ultima_actualizacion": "2026-12-29T18:39:15.384927",
   "noticias": [
+    {
+      "id": 1798569555,
+      "titulo": "GENSA busca comprar hasta 24.000 toneladas de carbón para TermoPaipa - Caracol Radio",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxORTRRNnNDSFVFRktlUTZqcTU2OVNGeVkzTGQwS1A1aUt3dVVROVlsRDZZbkdKT1ZEUVhYQ19LTERtQXNuZndxTjNkSjEzc0dib3NLZmtMMVdlYXZyQ0FxS2ZwY21Peks0MTBsNGVJZ09KdmNrOHgxTGEwamJ0bUlBQzN4WW9KeW1aRldDQi1sUDJOdEsyeExVbEpBRDE0OGk3RUN1dtIBuAFBVV",
+      "fuente": "Caracol Radio",
+      "fecha": "2026-09-23T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORTRRNnNDSFVFRktlUTZqcTU2OVNGeVkzTGQwS1A1aUt3dVVROVlsRDZZbkdKT1ZEUVhYQ19LTERtQXNuZndxTjNkSjEzc0dib3NLZmtMMVdlYXZyQ0FxS2ZwY21Peks0MTBsNGVJZ09KdmNrOHgxTGEwamJ0bUlBQzN4WW9KeW1aRldDQi1sUDJOdEsyeExVbEpBRDE0OGk3RUN1dtIBuAFBVV95cUxPbkJXY3Bid1l5MGZEdG5qeWtqN1V5V0ljTE8ybXY3WXk1eWZfTUczVVBSS3U1T2xwbU5pOXBGUVY1OE9OaDZfS3VZaW5CeFlZTF9LWUFUcGRIdS1sbzRDOHFKa21iM2h0aHA3WktiaUJjVjhoY0VMYlEzSUQxVFJPMHJfTVdBNFJOcVJfbFFwb25BbXJrYkdOMWx6ZG9RRXIxbVMtOXhFZF9DZDc0emE1QUZVZWlScXY2?oc=5",
+      "tags": [
+        "mercado",
+        "precio carbón térmico"
+      ]
+    },
     {
       "id": 1798391886,
       "titulo": "9 ASX income stocks for 2024 - TradingView",
@@ -884,21 +899,6 @@
       "tags": [
         "mercado",
         "carbón coquizable metalúrgico"
-      ]
-    },
-    {
-      "id": 1793117874,
-      "titulo": "La escasez global de gas hace que las plantas de carbón restantes en Europa sean rentables",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La escasez global de gas hace que las plantas de carbón restantes en Europa sean rentables",
-      "fuente": "País Minero",
-      "fecha": "2026-10-27T16:17:54.309404",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32383:la-escasez-global-de-gas-hace-que-las-plantas-de-carbon-restantes-en-europa-sean-20261017050309&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
       ]
     }
   ]
