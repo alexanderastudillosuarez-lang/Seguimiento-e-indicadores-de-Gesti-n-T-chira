@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-29T18:39:15.384927",
+  "ultima_actualizacion": "2026-12-30T23:11:56.744841",
   "noticias": [
+    {
+      "id": 1798672316,
+      "titulo": "Sector del acero en Colombia pide medidas urgentes por fuerte aumento del precio del gas",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: Sector del acero en Colombia pide medidas urgentes por fuerte aumento del precio del gas",
+      "fuente": "País Minero",
+      "fecha": "2026-12-30T23:11:56.743736",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=34077:sector-del-acero-en-colombia-pide-medidas-urgentes-por-fuerte-aumento-del-precio-20261229170631&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1798672315,
+      "titulo": "Colombia apuesta por carbón metalúrgico y coque - BNamericas",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2h1VEJYWC1MWVJqLWVQWHhpMU85SFJxanJDdmF3YmREeDNYSVF6N3VjamR2aUpXaFljaGlfeG9XREZnVWtrU05PQmQ0U0l1aXRLYVRXNFprTGNOOVRGV1N4UXo4Q2pzNllOeHFtWGhDWFdFQV9FSTZyM1ZfVmtQOXNyMmRtVFM3SUhrNUZ0WQ?oc=5\" target=\"_blank\">Colombia apue",
+      "fuente": "BNamericas",
+      "fecha": "2023-09-27T07:00:00",
+      "categoria": "carbon",
+      "mineral": "carbon_coquizable",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2h1VEJYWC1MWVJqLWVQWHhpMU85SFJxanJDdmF3YmREeDNYSVF6N3VjamR2aUpXaFljaGlfeG9XREZnVWtrU05PQmQ0U0l1aXRLYVRXNFprTGNOOVRGV1N4UXo4Q2pzNllOeHFtWGhDWFdFQV9FSTZyM1ZfVmtQOXNyMmRtVFM3SUhrNUZ0WQ?oc=5",
+      "tags": [
+        "mercado",
+        "carbón coquizable metalúrgico"
+      ]
+    },
     {
       "id": 1798569555,
       "titulo": "GENSA busca comprar hasta 24.000 toneladas de carbón para TermoPaipa - Caracol Radio",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "site:laopinion.co minería carbón Táchira"
-      ]
-    },
-    {
-      "id": 1793379489,
-      "titulo": "Noticias de CNBC TV18 en TradingView, de fecha 2026-10-13 — cnbctv:7b6a67bab094b:0 - TradingView",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiX1BqcHFUOTZDV3U3SmpPSnlVM253alQyVXY4VFNvbzM1MXFTOElqejBGaTdqcGJUcUhZTVZUMnFWT2ZrZGw3ZU5yX1hiZGx6X2kwaF9nMHFSWG8zZHVxWFZ4TENkZw?oc=5\" target=\"_blank\">Noticias de CNBC TV18 en TradingView, de fecha 2026-10-13 — cnbctv:7b",
-      "fuente": "TradingView",
-      "fecha": "2026-10-13T07:00:00",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBiX1BqcHFUOTZDV3U3SmpPSnlVM253alQyVXY4VFNvbzM1MXFTOElqejBGaTdqcGJUcUhZTVZUMnFWT2ZrZGw3ZU5yX1hiZGx6X2kwaF9nMHFSWG8zZHVxWFZ4TENkZw?oc=5",
-      "tags": [
-        "mercado",
-        "coking coal price"
-      ]
-    },
-    {
-      "id": 1793206995,
-      "titulo": "Precio del Carbón de Coque: Noticias y Pronósticos - FocusEconomics",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTFBuV3puMnJxRWl6ZE1oc2J2RWUtSUhia1dLd283WDZMZ3lRbXFleGYxZ0xNYkFsZE0ycm9QYzVRWnNIVlp3OWNEcFNsTVZfYno1YS0teTRpMkxWVkNnZWkwVU45WVlxR3F0T3dDbEV5VHo3cDBTT2c?oc=5\" target=\"_blank\">Precio del Carbón de Coque: Noticias y Pronóstic",
-      "fuente": "FocusEconomics",
-      "fecha": "2024-03-16T00:43:58",
-      "categoria": "carbon",
-      "mineral": "carbon_coquizable",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuV3puMnJxRWl6ZE1oc2J2RWUtSUhia1dLd283WDZMZ3lRbXFleGYxZ0xNYkFsZE0ycm9QYzVRWnNIVlp3OWNEcFNsTVZfYno1YS0teTRpMkxWVkNnZWkwVU45WVlxR3F0T3dDbEV5VHo3cDBTT2c?oc=5",
-      "tags": [
-        "mercado",
-        "carbón coquizable metalúrgico"
       ]
     }
   ]
