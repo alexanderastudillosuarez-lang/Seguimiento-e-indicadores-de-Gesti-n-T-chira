@@ -1,6 +1,36 @@
 {
-  "ultima_actualizacion": "2026-12-30T23:11:56.744841",
+  "ultima_actualizacion": "2027-01-01T18:46:52.754731",
   "noticias": [
+    {
+      "id": 1798829212,
+      "titulo": "El Departamento de Energía obliga nuevamente a la última planta de carbón de Washington a mantenerse abierta, costando $43 millones sin justificación.",
+      "resumen": "Noticia del sector minero del carbón publicada por País Minero: El Departamento de Energía obliga nuevamente a la última planta de carbón de Washington a mantenerse abierta, costando $43 millones sin justificación.",
+      "fuente": "País Minero",
+      "fecha": "2027-01-01T18:46:52.753441",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=33742:el-departamento-de-energia-obliga-nuevamente-a-la-ultima-planta-de-carbon-de-was-20261214160446&catid=116&Itemid=10001",
+      "tags": [
+        "carbón",
+        "país minero"
+      ]
+    },
+    {
+      "id": 1798829209,
+      "titulo": "Precio del Carbón Térmico: Gráficos y Noticias - FocusEconomics",
+      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9tQjNzV2ZORWhCT0dJZXZReWJzYzJ2Sk9lT25NbDNZUFl2eDV3VXp3WGlxSkxEeVNVN21EWXZxakZLOUhOZWwxLVNNQ3h3NG9NLXE4VnFZMjJZeWszYUI4bnF0cFY5LWlXY0xOYXhpZTZBVjUtQlhr?oc=5\" target=\"_blank\">Precio del Carbón Térmico: Gráficos y Noticias<",
+      "fuente": "FocusEconomics",
+      "fecha": "2024-03-16T00:44:02",
+      "categoria": "carbon",
+      "mineral": "carbon_energetico",
+      "sentimiento": "neutral",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9tQjNzV2ZORWhCT0dJZXZReWJzYzJ2Sk9lT25NbDNZUFl2eDV3VXp3WGlxSkxEeVNVN21EWXZxakZLOUhOZWwxLVNNQ3h3NG9NLXE4VnFZMjJZeWszYUI4bnF0cFY5LWlXY0xOYXhpZTZBVjUtQlhr?oc=5",
+      "tags": [
+        "mercado",
+        "thermal coal price"
+      ]
+    },
     {
       "id": 1798672316,
       "titulo": "Sector del acero en Colombia pide medidas urgentes por fuerte aumento del precio del gas",
@@ -869,36 +899,6 @@
       "tags": [
         "mercado",
         "roca fosfática precio"
-      ]
-    },
-    {
-      "id": 1793462370,
-      "titulo": "La creciente factura del gas en Europa está llevando a las empresas de servicios públicos a regresar al carbón.",
-      "resumen": "Noticia del sector minero del carbón publicada por País Minero: La creciente factura del gas en Europa está llevando a las empresas de servicios públicos a regresar al carbón.",
-      "fuente": "País Minero",
-      "fecha": "2026-10-31T15:59:30.293022",
-      "categoria": "carbon",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://www.paisminero.com/index.php?option=com_content&view=article&id=32071:la-creciente-factura-del-gas-en-europa-esta-llevando-a-las-empresas-de-servicios-20261002150435&catid=116&Itemid=10001",
-      "tags": [
-        "carbón",
-        "país minero"
-      ]
-    },
-    {
-      "id": 1793462366,
-      "titulo": "El carbón en Norte de Santander: el ‘seguro energético’ que multiplica por 3,4 cada peso invertido - La Opinión Cúcuta",
-      "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxORkJkVUp1d2xOaHhtNlZuYktqZGRYZ2JkM0VCVDl0MzMyR1k1YnVOUFpSZFZ3NDR1QU5NajdsRURzNEJ0MkxfZ04tc1dHMVRpOUNZTklPcFN3cXQ0ZUtSVnZKZ3hTSmw0aHhWcEx2Q19ydkw2V3kxaS0ydDFqY3p4dGJKTnEyTl9YdG5RUG5IMG5JSDFCVzJOQTFaay1MOURwamR3TVdfRnI2bH",
-      "fuente": "La Opinión Cúcuta",
-      "fecha": "2026-10-28T11:30:26",
-      "categoria": "geopolitica",
-      "mineral": "carbon_energetico",
-      "sentimiento": "neutral",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORkJkVUp1d2xOaHhtNlZuYktqZGRYZ2JkM0VCVDl0MzMyR1k1YnVOUFpSZFZ3NDR1QU5NajdsRURzNEJ0MkxfZ04tc1dHMVRpOUNZTklPcFN3cXQ0ZUtSVnZKZ3hTSmw0aHhWcEx2Q19ydkw2V3kxaS0ydDFqY3p4dGJKTnEyTl9YdG5RUG5IMG5JSDFCVzJOQTFaay1MOURwamR3TVdfRnI2bHhlTG9UN2F2QXU?oc=5",
-      "tags": [
-        "mercado",
-        "site:laopinion.co minería carbón Táchira"
       ]
     }
   ]
